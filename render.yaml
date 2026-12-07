@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: cacib-finder
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --timeout 120 --workers 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.4"
+      - key: CACIB_DB
+        value: cacib.db
