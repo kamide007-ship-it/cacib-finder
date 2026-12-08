@@ -1,1458 +1,1513 @@
 {
-"AFFENPINSCHER": {
-"en": "AFFENPINSCHER",
-"no": "186"
-},
-"AFGHAN HOUND": {
-"en": "AFGHAN HOUND",
-"no": "228"
-},
-"AIREDALE TERRIER": {
-"en": "AIREDALE TERRIER",
-"no": "7"
-},
-"AKITA": {
-"en": "AKITA",
-"no": "255"
-},
-"ALASKAN MALAMUTE": {
-"en": "ALASKAN MALAMUTE",
-"no": "243"
-},
-"ALPENLÄNDISCHE DACHSBRACKE": {
-"en": "ALPINE DACHSBRACKE",
-"no": "254"
-},
-"AMERICAN AKITA": {
-"en": "AMERICAN AKITA",
-"no": "344"
-},
-"AMERICAN COCKER SPANIEL": {
-"en": "AMERICAN COCKER SPANIEL",
-"no": "167"
-},
-"AMERICAN FOXHOUND": {
-"en": "AMERICAN FOXHOUND",
-"no": "303"
-},
-"AMERICAN STAFFORDSHIRE TERRIER": {
-"en": "AMERICAN STAFFORDSHIRE TERRIER",
-"no": "286"
-},
-"AMERICAN WATER SPANIEL": {
-"en": "AMERICAN WATER SPANIEL",
-"no": "301"
-},
-"ANGLO-FRANÇAIS DE PETITE VENERIE": {
-"en": "MEDIUM SIZED ANGLO FRENCH HOUND",
-"no": "325"
-},
-"ANJING KINTAMANI-BALI": {
-"en": "KINTAMANI BALI DOG",
-"no": "362"
-},
-"APPENZELLER SENNENHUND": {
-"en": "APPENZELL CATTLE DOG",
-"no": "46"
-},
-"ARIEGEOIS": {
-"en": "ARIEGEOIS",
-"no": "20"
-},
-"AUSTRALIAN CATTLE DOG": {
-"en": "AUSTRALIAN CATTLE DOG",
-"no": "287"
-},
-"AUSTRALIAN KELPIE": {
-"en": "AUSTRALIAN KELPIE",
-"no": "293"
-},
-"AUSTRALIAN SHEPHERD": {
-"en": "AUSTRALIAN SHEPHERD",
-"no": "342"
-},
-"AUSTRALIAN SILKY TERRIER": {
-"en": "AUSTRALIAN SILKY TERRIER",
-"no": "236"
-},
-"AUSTRALIAN STUMPY TAIL CATTLE DOG": {
-"en": "AUSTRALIAN STUMPY TAIL CATTLE DOG",
-"no": "351"
-},
-"AUSTRALIAN TERRIER": {
-"en": "AUSTRALIAN TERRIER",
-"no": "8"
-},
-"AZAWAKH": {
-"en": "AZAWAKH",
-"no": "307"
-},
-"AÏDI (CHIEN DE MONTAGNE DE L'ATLAS)": {
-"en": "ATLAS MOUNTAIN DOG AIDI",
-"no": "247"
-},
-"BARBET": {
-"en": "FRENCH WATER DOG",
-"no": "105"
-},
-"BASENJI": {
-"en": "BASENJI",
-"no": "43"
-},
-"BASSET ARTESIEN NORMAND": {
-"en": "NORMAN ARTESIEN BASSET",
-"no": "34"
-},
-"BASSET BLEU DE GASCOGNE": {
-"en": "BLUE GASCONY BASSET",
-"no": "35"
-},
-"BASSET FAUVE DE BRETAGNE": {
-"en": "BASSET FAUVE DE BRETAGNE",
-"no": "36"
-},
-"BASSET HOUND": {
-"en": "BASSET HOUND",
-"no": "163"
-},
-"BAYERISCHER GEBIRGSSCHWEISSHUND": {
-"en": "BAVARIAN MOUNTAIN SCENT HOUND",
-"no": "217"
-},
-"BEAGLE": {
-"en": "BEAGLE",
-"no": "161"
-},
-"BEAGLE-HARRIER": {
-"en": "BEAGLE HARRIER",
-"no": "290"
-},
-"BEARDED COLLIE": {
-"en": "BEARDED COLLIE",
-"no": "271"
-},
-"BEDLINGTON TERRIER": {
-"en": "BEDLINGTON TERRIER",
-"no": "9"
-},
-"BERGER BLANC SUISSE": {
-"en": "WHITE SWISS SHEPHERD DOG",
-"no": "347"
-},
-"BERGER DE BEAUCE": {
-"en": "BEAUCE SHEEPDOG",
-"no": "44"
-},
-"BERGER DE BRIE": {
-"en": "BRIARD",
-"no": "113"
-},
-"BERGER DE PICARDIE": {
-"en": "PICARDY SHEEPDOG",
-"no": "176"
-},
-"BERNER SENNENHUND": {
-"en": "BERNESE MOUNTAIN DOG",
-"no": "45"
-},
-"BICHON A POIL FRISE": {
-"en": "BICHON FRISE",
-"no": "215"
-},
-"BICHON HAVANAIS": {
-"en": "HAVANESE",
-"no": "250"
-},
-"BILLY": {
-"en": "BILLY",
-"no": "25"
-},
-"BLACK AND TAN COONHOUND": {
-"en": "BLACK AND TAN COONHOUND",
-"no": "300"
-},
-"BOLOGNESE": {
-"en": "BOLOGNESE",
-"no": "196"
-},
-"BORDER COLLIE": {
-"en": "BORDER COLLIE",
-"no": "297"
-},
-"BORDER TERRIER": {
-"en": "BORDER TERRIER",
-"no": "10"
-},
-"BOSANSKI OSTRODLAKI GONIC-BARAK": {
-"en": "BOSNIAN BROKEN HAIRED HOUND CALLED BARAK",
-"no": "155"
-},
-"BOSTON TERRIER": {
-"en": "BOSTON TERRIER",
-"no": "140"
-},
-"BOULEDOGUE FRANÇAIS": {
-"en": "FRENCH BULLDOG",
-"no": "101"
-},
-"BOUVIER DES ARDENNES": {
-"en": "BOUVIER DES ARDENNES",
-"no": "171"
-},
-"BOUVIER DES FLANDRES-VLAAMSE KOEHOND": {
-"en": "BOUVIER DES FLANDRES",
-"no": "191"
-},
-"BRACCO ITALIANO": {
-"en": "ITALIAN POINTING DOG",
-"no": "202"
-},
-"BRANDLBRACKE - (VIERÄUGL)": {
-"en": "AUSTRIAN BLACK AND TAN HOUND",
-"no": "63"
-},
-"BRAQUE D'AUVERGNE": {
-"en": "AUVERGNE POINTER",
-"no": "180"
-},
-"BRAQUE DE L'ARIÈGE": {
-"en": "ARIEGE POINTING DOG",
-"no": "177"
-},
-"BRAQUE DU BOURBONNAIS": {
-"en": "BOURBONNAIS POINTING DOG",
-"no": "179"
-},
-"BRAQUE FRANÇAIS - TYPE GASCOGNE": {
-"en": "FRENCH POINTING DOG GASCOGNE TYPE",
-"no": "133"
-},
-"BRAQUE FRANÇAIS - TYPE PYRENEES": {
-"en": "FRENCH POINTING DOG PYRENEAN TYPE",
-"no": "134"
-},
-"BRAQUE SAINT-GERMAIN": {
-"en": "SAINT GERMAIN POINTER",
-"no": "115"
-},
-"BRIQUET GRIFFON VENDEEN": {
-"en": "BRIQUET GRIFFON VENDEEN",
-"no": "19"
-},
-"BROHOLMER": {
-"en": "BROHOLMER",
-"no": "315"
-},
-"BULDOGUE CAMPEIRO": {
-"en": "BRAZILIAN CAMPEIRO BULLDOG",
-"no": "374"
-},
-"BULL TERRIER": {
-"en": "BULL TERRIER",
-"no": "11"
-},
-"BULLDOG": {
-"en": "BULLDOG",
-"no": "149"
-},
-"BULLMASTIFF": {
-"en": "BULLMASTIFF",
-"no": "157"
-},
-"CA DE BESTIAR": {
-"en": "MAJORCA SHEPHERD DOG",
-"no": "321"
-},
-"CAIRN TERRIER": {
-"en": "CAIRN TERRIER",
-"no": "4"
-},
-"CANAAN DOG": {
-"en": "CANAAN DOG",
-"no": "273"
-},
-"CANADIAN ESKIMO DOG": {
-"en": "CANADIAN ESKIMO DOG",
-"no": "211"
-},
-"CANE CORSO ITALIANO": {
-"en": "ITALIAN CANE CORSO",
-"no": "343"
-},
-"CANE DA PASTORE ABRUZZESE MAREMMANO": {
-"en": "ABRUZZES AND MAREMMA SHEPHERD DOG",
-"no": "201"
-},
-"CANE DA PASTORE BERGAMASCO": {
-"en": "BERGAMASCO SHEPHERD DOG",
-"no": "194"
-},
-"CANICHE": {
-"en": "POODLE",
-"no": "172"
-},
-"CAVALIER KING CHARLES SPANIEL": {
-"en": "CAVALIER KING CHARLES SPANIEL",
-"no": "136"
-},
-"CESKOSLOVENSKÝ VLCIAK": {
-"en": "CZECHOSLOVAKIAN WOLFDOG",
-"no": "332"
-},
-"CESKÝ FOUSEK": {
-"en": "BOHEMIAN WIRE HAIRED POINTING GRIFFON",
-"no": "245"
-},
-"CESKÝ TERIER": {
-"en": "CZECH TERRIER",
-"no": "246"
-},
-"CHART POLSKI": {
-"en": "POLISH GREYHOUND",
-"no": "333"
-},
-"CHESAPEAKE BAY RETRIEVER": {
-"en": "CHESAPEAKE BAY RETRIEVER",
-"no": "263"
-},
-"CHIEN D'ARTOIS": {
-"en": "ARTOIS HOUND",
-"no": "28"
-},
-"CHIEN DE BERGER BELGE": {
-"en": "BELGIAN SHEPHERD DOG",
-"no": "15"
-},
-"CHIEN DE BERGER DES PYRENEES A FACE RASE": {
-"en": "PYRENEAN SHEEPDOG SMOOTH FACED",
-"no": "138"
-},
-"CHIEN DE BERGER DES PYRENEES A POIL LONG": {
-"en": "LONG HAIRED PYRENEAN SHEEPDOG",
-"no": "141"
-},
-"CHIEN DE MONTAGNE DES PYRENEES": {
-"en": "PYRENEAN MOUNTAIN DOG",
-"no": "137"
-},
-"CHIEN DE SAINT HUBERT": {
-"en": "BLOODHOUND",
-"no": "84"
-},
-"CHIHUAHUEÑO": {
-"en": "CHIHUAHUA",
-"no": "218"
-},
-"CHIN": {
-"en": "JAPANESE CHIN",
-"no": "206"
-},
-"CHINESE CRESTED DOG": {
-"en": "CHINESE CRESTED DOG",
-"no": "288"
-},
-"CHODSKÝ PES": {
-"en": "BOHEMIAN SHEPHERD DOG",
-"no": "364"
-},
-"CHOW CHOW": {
-"en": "CHOW CHOW",
-"no": "205"
-},
-"CIMARRÓN URUGUAYO": {
-"en": "CIMARRON URUGUAYO",
-"no": "353"
-},
-"CIOBANESC ROMÂNESC CARPATIN": {
-"en": "ROMANIAN CARPATHIAN SHEPHERD DOG",
-"no": "350"
-},
-"CIOBANESC ROMÂNESC DE BUCOVINA": {
-"en": "ROMANIAN BUCOVINA SHEPHERD",
-"no": "357"
-},
-"CIOBANESC ROMÂNESC MIORITIC": {
-"en": "ROMANIAN MIORITIC SHEPHERD DOG",
-"no": "349"
-},
-"CIOBĂNESC ROMÂNESC CORB": {
-"en": "ROMANIAN RAVEN SHEPHERD DOG",
-"no": "373"
-},
-"CIRNECO DELL'ETNA": {
-"en": "CIRNECO DELL ETNA",
-"no": "199"
-},
-"CLUMBER SPANIEL": {
-"en": "CLUMBER SPANIEL",
-"no": "109"
-},
-"COLLIE ROUGH": {
-"en": "COLLIE ROUGH",
-"no": "156"
-},
-"COLLIE SMOOTH": {
-"en": "COLLIE SMOOTH",
-"no": "296"
-},
-"CONTINENTAL BULLDOG": {
-"en": "CONTINENTAL BULLDOG",
-"no": "369"
-},
-"COTON DE TULEAR": {
-"en": "COTON DE TULEAR",
-"no": "283"
-},
-"CRNOGORSKI PLANINSKI GONIC": {
-"en": "MONTENEGRIN MOUNTAIN HOUND",
-"no": "279"
-},
-"CURLY COATED RETRIEVER": {
-"en": "CURLY COATED RETRIEVER",
-"no": "110"
-},
-"CÃO DA SERRA DA ESTRELA": {
-"en": "ESTRELA MOUNTAIN DOG",
-"no": "173"
-},
-"CÃO DA SERRA DE AIRES": {
-"en": "PORTUGUESE SHEEPDOG",
-"no": "93"
-},
-"CÃO DE CASTRO LABOREIRO": {
-"en": "CASTRO LABOREIRO DOG",
-"no": "170"
-},
-"CÃO DE GADO TRANSMONTANO": {
-"en": "TRANSMONTANO MASTIFF",
-"no": "368"
-},
-"CÃO DE ÁGUA PORTUGUÊS": {
-"en": "PORTUGUESE WATER DOG",
-"no": "37"
-},
-"CÃO FILA DE SÃO MIGUEL": {
-"en": "SAINT MIGUEL CATTLE DOG",
-"no": "340"
-},
-"DACHSHUND": {
-"en": "DACHSHUND",
-"no": "148"
-},
-"DALMATINSKI PAS": {
-"en": "DALMATIAN",
-"no": "153"
-},
-"DANDIE DINMONT TERRIER": {
-"en": "DANDIE DINMONT TERRIER",
-"no": "168"
-},
-"DANSK-SVENSK GÅRDSHUND": {
-"en": "DANISH SWEDISH FARMDOG",
-"no": "356"
-},
-"DEERHOUND": {
-"en": "DEERHOUND",
-"no": "164"
-},
-"DEUTSCH DRAHTHAAR": {
-"en": "GERMAN WIRE HAIRED POINTING DOG",
-"no": "98"
-},
-"DEUTSCH KURZHAAR": {
-"en": "GERMAN SHORT HAIRED POINTING DOG",
-"no": "119"
-},
-"DEUTSCH LANGHAAR": {
-"en": "DEUTSCH LANGHAAR",
-"no": "117"
-},
-"DEUTSCH STICHELHAAR": {
-"en": "DEUTSCH STICHELHAAR",
-"no": "232"
-},
-"DEUTSCHE BRACKE": {
-"en": "GERMAN HOUND",
-"no": "299"
-},
-"DEUTSCHE DOGGE": {
-"en": "GREAT DANE",
-"no": "235"
-},
-"DEUTSCHER BOXER": {
-"en": "BOXER",
-"no": "144"
-},
-"DEUTSCHER JAGDTERRIER": {
-"en": "GERMAN HUNTING TERRIER",
-"no": "103"
-},
-"DEUTSCHER PINSCHER": {
-"en": "GERMAN PINSCHER",
-"no": "184"
-},
-"DEUTSCHER SCHÄFERHUND": {
-"en": "GERMAN SHEPHERD DOG",
-"no": "166"
-},
-"DEUTSCHER SPITZ": {
-"en": "GERMAN SPITZ",
-"no": "97"
-},
-"DEUTSCHER WACHTELHUND": {
-"en": "GERMAN SPANIEL",
-"no": "104"
-},
-"DO-KHYI": {
-"en": "TIBETAN MASTIFF",
-"no": "230"
-},
-"DOBERMANN": {
-"en": "DOBERMANN",
-"no": "143"
-},
-"DOGO ARGENTINO": {
-"en": "DOGO ARGENTINO",
-"no": "292"
-},
-"DOGUE DE BORDEAUX": {
-"en": "DOGUE DE BORDEAUX",
-"no": "116"
-},
-"DRENTSCHE PATRIJSHOND": {
-"en": "DRENTSCHE PARTRIDGE DOG",
-"no": "224"
-},
-"DREVER": {
-"en": "DREVER",
-"no": "130"
-},
-"DRÓTZÖRÜ  MAGYAR VIZSLA": {
-"en": "HUNGARIAN WIRE HAIRED POINTER",
-"no": "239"
-},
-"DUNKER": {
-"en": "NORWEGIAN HOUND",
-"no": "203"
-},
-"EESTI HAGIJAS": {
-"en": "ESTONIAN HOUND",
-"no": "366"
-},
-"ENGLISH COCKER SPANIEL": {
-"en": "ENGLISH COCKER SPANIEL",
-"no": "5"
-},
-"ENGLISH FOXHOUND": {
-"en": "ENGLISH FOXHOUND",
-"no": "159"
-},
-"ENGLISH POINTER": {
-"en": "ENGLISH POINTER",
-"no": "1"
-},
-"ENGLISH SETTER": {
-"en": "ENGLISH SETTER",
-"no": "2"
-},
-"ENGLISH SPRINGER SPANIEL": {
-"en": "ENGLISH SPRINGER SPANIEL",
-"no": "125"
-},
-"ENGLISH TOY TERRIER": {
-"en": "ENGLISH TOY TERRIER BLACK TAN",
-"no": "13"
-},
-"ENTLEBUCHER SENNENHUND": {
-"en": "ENTLEBUCH CATTLE DOG",
-"no": "47"
-},
-"EPAGNEUL BLEU DE PICARDIE": {
-"en": "BLUE PICARDY SPANIEL",
-"no": "106"
-},
-"EPAGNEUL BRETON": {
-"en": "BRITTANY SPANIEL",
-"no": "95"
-},
-"EPAGNEUL DE PONT-AUDEMER": {
-"en": "PONT AUDEMER SPANIEL",
-"no": "114"
-},
-"EPAGNEUL FRANÇAIS": {
-"en": "FRENCH SPANIEL",
-"no": "175"
-},
-"EPAGNEUL NAIN CONTINENTAL": {
-"en": "CONTINENTAL TOY SPANIEL",
-"no": "77"
-},
-"EPAGNEUL PICARD": {
-"en": "PICARDY SPANIEL",
-"no": "108"
-},
-"ERDÉLYI KOPÓ": {
-"en": "HUNGARIAN HOUND TRANSYLVANIAN SCENT HOUND",
-"no": "241"
-},
-"EURASIER": {
-"en": "EURASIAN",
-"no": "291"
-},
-"FIELD SPANIEL": {
-"en": "FIELD SPANIEL",
-"no": "123"
-},
-"FILA BRASILEIRO": {
-"en": "FILA BRASILEIRO",
-"no": "225"
-},
-"FLAT COATED RETRIEVER": {
-"en": "FLAT COATED RETRIEVER",
-"no": "121"
-},
-"FOX TERRIER (SMOOTH)": {
-"en": "FOX TERRIER SMOOTH",
-"no": "12"
-},
-"FOX TERRIER (WIRE)": {
-"en": "FOX TERRIER WIRE",
-"no": "169"
-},
-"FRANÇAIS BLANC ET NOIR": {
-"en": "FRENCH WHITE BLACK HOUND",
-"no": "220"
-},
-"FRANÇAIS BLANC ET ORANGE": {
-"en": "FRENCH WHITE AND ORANGE HOUND",
-"no": "316"
-},
-"FRANÇAIS TRICOLORE": {
-"en": "FRENCH TRICOLOUR HOUND",
-"no": "219"
-},
-"GALGO ESPAÑOL": {
-"en": "SPANISH GREYHOUND",
-"no": "285"
-},
-"GAMMEL DANSK HØNSEHUND": {
-"en": "OLD DANISH POINTING DOG",
-"no": "281"
-},
-"GASCON SAINTONGEOIS": {
-"en": "GASCON SAINTONGEOIS",
-"no": "21"
-},
-"GOLDEN RETRIEVER": {
-"en": "GOLDEN RETRIEVER",
-"no": "111"
-},
-"GONCZY POLSKI": {
-"en": "POLISH HUNTING DOG",
-"no": "354"
-},
-"GORDON SETTER": {
-"en": "GORDON SETTER",
-"no": "6"
-},
-"GOS D'ATURA CATALÀ": {
-"en": "CATALAN SHEEPDOG",
-"no": "87"
-},
-"GOS RATER VALENCIÀ": {
-"en": "VALENCIAN TERRIER",
-"no": "370"
-},
-"GRAND ANGLO-FRANÇAIS BLANC ET NOIR": {
-"en": "GREAT ANGLO FRENCH WHITE AND BLACK HOUND",
-"no": "323"
-},
-"GRAND ANGLO-FRANÇAIS BLANC ET ORANGE": {
-"en": "GREAT ANGLO FRENCH WHITE ORANGE HOUND",
-"no": "324"
-},
-"GRAND ANGLO-FRANÇAIS TRICOLORE": {
-"en": "GREAT ANGLO FRENCH TRICOLOUR HOUND",
-"no": "322"
-},
-"GRAND BASSET GRIFFON VENDEEN": {
-"en": "GRAND BASSET GRIFFON VENDEEN",
-"no": "33"
-},
-"GRAND BLEU DE GASCOGNE": {
-"en": "GREAT GASCONY BLUE",
-"no": "22"
-},
-"GRAND GRIFFON VENDEEN": {
-"en": "GRAND GRIFFON VENDEEN",
-"no": "282"
-},
-"GREYHOUND": {
-"en": "GREYHOUND",
-"no": "158"
-},
-"GRIFFON A POIL DUR KORTHALS": {
-"en": "WIRE HAIRED POINTING GRIFFON KORTHALS",
-"no": "107"
-},
-"GRIFFON BELGE": {
-"en": "GRIFFON BELGE",
-"no": "81"
-},
-"GRIFFON BLEU DE GASCOGNE": {
-"en": "BLUE GASCONY GRIFFON",
-"no": "32"
-},
-"GRIFFON BRUXELLOIS": {
-"en": "GRIFFON BRUXELLOIS",
-"no": "80"
-},
-"GRIFFON FAUVE DE BRETAGNE": {
-"en": "FAWN BRITTANY GRIFFON",
-"no": "66"
-},
-"GRIFFON NIVERNAIS": {
-"en": "GRIFFON NIVERNAIS",
-"no": "17"
-},
-"GROSSER MÜNSTERLÄNDER VORSTEHHUND": {
-"en": "LARGE MUNSTERLANDER",
-"no": "118"
-},
-"GROSSER SCHWEIZER SENNENHUND": {
-"en": "GREAT SWISS MOUNTAIN DOG",
-"no": "58"
-},
-"GRØNLANDSHUND": {
-"en": "GREENLAND DOG",
-"no": "274"
-},
-"HALDENSTØVER": {
-"en": "HALDEN HOUND",
-"no": "267"
-},
-"HAMILTONSTÖVARE": {
-"en": "HAMILTONSTOVARE",
-"no": "132"
-},
-"HANNOVERSCHER SCHWEISSHUND": {
-"en": "HANOVERIAN SCENT HOUND",
-"no": "213"
-},
-"HARRIER": {
-"en": "HARRIER",
-"no": "295"
-},
-"HELLINIKOS ICHNILATIS": {
-"en": "HELLENIC HOUND",
-"no": "214"
-},
-"HOKKAIDO": {
-"en": "HOKKAIDO",
-"no": "261"
-},
-"HOLLANDSE HERDERSHOND": {
-"en": "DUTCH SHEPHERD DOG",
-"no": "223"
-},
-"HOLLANDSE SMOUSHOND": {
-"en": "DUTCH SMOUSHOND",
-"no": "308"
-},
-"HOVAWART": {
-"en": "HOVAWART",
-"no": "190"
-},
-"HRVATSKI OVCAR": {
-"en": "CROATIAN SHEPHERD DOG",
-"no": "277"
-},
-"HYGENHUND": {
-"en": "HYGEN HOUND",
-"no": "266"
-},
-"IRISH GLEN OF IMAAL TERRIER": {
-"en": "IRISH GLEN OF IMAAL TERRIER",
-"no": "302"
-},
-"IRISH RED AND WHITE SETTER": {
-"en": "IRISH RED AND WHITE SETTER",
-"no": "330"
-},
-"IRISH RED SETTER": {
-"en": "IRISH RED SETTER",
-"no": "120"
-},
-"IRISH SOFT COATED WHEATEN TERRIER": {
-"en": "IRISH SOFT COATED WHEATEN TERRIER",
-"no": "40"
-},
-"IRISH TERRIER": {
-"en": "IRISH TERRIER",
-"no": "139"
-},
-"IRISH WATER SPANIEL": {
-"en": "IRISH WATER SPANIEL",
-"no": "124"
-},
-"IRISH WOLFHOUND": {
-"en": "IRISH WOLFHOUND",
-"no": "160"
-},
-"ISTARSKI  OSTRODLAKI  GONIC": {
-"en": "ISTRIAN WIRE HAIRED HOUND",
-"no": "152"
-},
-"ISTARSKI KRATKODLAKI GONIC": {
-"en": "ISTRIAN SHORT HAIRED HOUND",
-"no": "151"
-},
-"JACK RUSSELL TERRIER": {
-"en": "JACK RUSSELL TERRIER",
-"no": "345"
-},
-"JUGOSLOVENSKI OVCARSKI PAS-SARPLANINAC": {
-"en": "YUGOSLAVIAN SHEPHERD DOG SHARPLANINA",
-"no": "41"
-},
-"JÄMTHUND": {
-"en": "JAMTHUND",
-"no": "42"
-},
-"KAI": {
-"en": "KAI",
-"no": "317"
-},
-"KANGAL ÇOBAN KÖPEGI": {
-"en": "KANGAL SHEPHERD DOG",
-"no": "331"
-},
-"KARJALANKARHUKOIRA": {
-"en": "KARELIAN BEAR DOG",
-"no": "48"
-},
-"KAVKAZSKAÏA OVTCHARKA": {
-"en": "CAUCASIAN SHEPHERD DOG",
-"no": "328"
-},
-"KAZAKH TAZY": {
-"en": "KAZAKH TAZY",
-"no": "372"
-},
-"KERRY BLUE TERRIER": {
-"en": "KERRY BLUE TERRIER",
-"no": "3"
-},
-"KING CHARLES SPANIEL": {
-"en": "KING CHARLES SPANIEL",
-"no": "128"
-},
-"KISHU": {
-"en": "KISHU",
-"no": "318"
-},
-"KLEINER MÜNSTERLÄNDER": {
-"en": "KLEINER MUNSTERLANDER",
-"no": "102"
-},
-"KOMONDOR": {
-"en": "KOMONDOR",
-"no": "53"
-},
-"KOREA JINDO DOG": {
-"en": "KOREA JINDO DOG",
-"no": "334"
-},
-"KRASKI OVCAR": {
-"en": "KARST SHEPHERD DOG",
-"no": "278"
-},
-"KROMFOHRLÄNDER": {
-"en": "KROMFOHRLANDER",
-"no": "192"
-},
-"KUVASZ": {
-"en": "KUVASZ",
-"no": "54"
-},
-"LABRADOR RETRIEVER": {
-"en": "LABRADOR RETRIEVER",
-"no": "122"
-},
-"LAGOTTO ROMAGNOLO": {
-"en": "ROMAGNA WATER DOG",
-"no": "298"
-},
-"LAKELAND TERRIER": {
-"en": "LAKELAND TERRIER",
-"no": "70"
-},
-"LANCASHIRE HEELER": {
-"en": "LANCASHIRE HEELER",
-"no": "360"
-},
-"LANDSEER (EUROPÄISCH-KONTINENTALER TYP)": {
-"en": "LANDSEER EUROPEAN CONTINENTAL TYPE",
-"no": "226"
-},
-"LAPINPOROKOIRA": {
-"en": "LAPPONIAN HERDER",
-"no": "284"
-},
-"LEONBERGER": {
-"en": "LEONBERGER",
-"no": "145"
-},
-"LHASA APSO": {
-"en": "LHASA APSO",
-"no": "227"
-},
-"MACEDONIAN SHEPHERD DOG KARAMAN": {
-"en": "MACEDONIAN SHEPHERD DOG KARAMAN",
-"no": "378"
-},
-"MAGYAR AGAR": {
-"en": "HUNGARIAN GREYHOUND",
-"no": "240"
-},
-"MALTESE": {
-"en": "MALTESE",
-"no": "65"
-},
-"MANCHESTER TERRIER": {
-"en": "MANCHESTER TERRIER",
-"no": "71"
-},
-"MASTIFF": {
-"en": "MASTIFF",
-"no": "264"
-},
-"MASTINO NAPOLETANO": {
-"en": "NEAPOLITAN MASTIFF",
-"no": "197"
-},
-"MASTÍN DEL PIRINEO": {
-"en": "PYRENEAN MASTIFF",
-"no": "92"
-},
-"MASTÍN ESPAÑOL": {
-"en": "SPANISH MASTIFF",
-"no": "91"
-},
-"MINIATURE AMERICAN SHEPHERD": {
-"en": "MINIATURE AMERICAN SHEPHERD",
-"no": "367"
-},
-"MINIATURE BULL TERRIER": {
-"en": "MINIATURE BULL TERRIER",
-"no": "359"
-},
-"MUDI": {
-"en": "MUDI",
-"no": "238"
-},
-"NEDERLANDSE KOOIKERHONDJE": {
-"en": "NEDERLANDSE KOOIKERHONDJE",
-"no": "314"
-},
-"NEDERLANDSE SCHAPENDOES": {
-"en": "DUTCH SCHAPENDOES",
-"no": "313"
-},
-"NEWFOUNDLAND": {
-"en": "NEWFOUNDLAND",
-"no": "50"
-},
-"NIHON SUPITTSU": {
-"en": "JAPANESE SPITZ",
-"no": "262"
-},
-"NIHON TERIA": {
-"en": "JAPANESE TERRIER",
-"no": "259"
-},
-"NORFOLK TERRIER": {
-"en": "NORFOLK TERRIER",
-"no": "272"
-},
-"NORRBOTTENSPETS": {
-"en": "NORRBOTTENSPITZ",
-"no": "276"
-},
-"NORSK BUHUND": {
-"en": "NORWEGIAN BUHUND",
-"no": "237"
-},
-"NORSK ELGHUND GRÅ": {
-"en": "NORWEGIAN ELKHOUND GREY",
-"no": "242"
-},
-"NORSK ELGHUND SORT": {
-"en": "NORWEGIAN ELKHOUND BLACK",
-"no": "268"
-},
-"NORSK LUNDEHUND": {
-"en": "NORWEGIAN LUNDEHUND",
-"no": "265"
-},
-"NORWICH TERRIER": {
-"en": "NORWICH TERRIER",
-"no": "72"
-},
-"NOVA SCOTIA DUCK TOLLING RETRIEVER": {
-"en": "NOVA SCOTIA DUCK TOLLING RETRIEVER",
-"no": "312"
-},
-"OGAR POLSKI": {
-"en": "POLISH HOUND",
-"no": "52"
-},
-"OLD ENGLISH SHEEPDOG": {
-"en": "OLD ENGLISH SHEEPDOG",
-"no": "16"
-},
-"OTTERHOUND": {
-"en": "OTTERHOUND",
-"no": "294"
-},
-"PARSON RUSSELL TERRIER": {
-"en": "PARSON RUSSELL TERRIER",
-"no": "339"
-},
-"PEKINGESE": {
-"en": "PEKINGESE",
-"no": "207"
-},
-"PERDIGUEIRO PORTUGUÊS": {
-"en": "PORTUGUESE POINTING DOG",
-"no": "187"
-},
-"PERDIGUERO DE BURGOS": {
-"en": "BURGOS POINTING DOG",
-"no": "90"
-},
-"PERRO DE AGUA ESPAÑOL": {
-"en": "SPANISH WATER DOG",
-"no": "336"
-},
-"PERRO DOGO MALLORQUÍN": {
-"en": "MAJORCA MASTIFF",
-"no": "249"
-},
-"PERRO SIN PELO DEL PERÚ": {
-"en": "PERUVIAN HAIRLESS DOG",
-"no": "310"
-},
-"PETIT BASSET GRIFFON VENDEEN": {
-"en": "PETIT BASSET GRIFFON VENDEEN",
-"no": "67"
-},
-"PETIT BLEU DE GASCOGNE": {
-"en": "SMALL BLUE GASCONY",
-"no": "31"
-},
-"PETIT BRABANÇON": {
-"en": "PETIT BRABANCON",
-"no": "82"
-},
-"PETIT CHIEN LION": {
-"en": "LITTLE LION DOG",
-"no": "233"
-},
-"PHARAOH HOUND": {
-"en": "PHARAOH HOUND",
-"no": "248"
-},
-"PICCOLO LEVRIERO ITALIANO": {
-"en": "ITALIAN SIGHTHOUND",
-"no": "200"
-},
-"PODENCO CANARIO": {
-"en": "CANARIAN WARREN HOUND",
-"no": "329"
-},
-"PODENCO IBICENCO": {
-"en": "IBIZAN PODENCO",
-"no": "89"
-},
-"PODENGO PORTUGUÊS": {
-"en": "PORTUGUESE WARREN HOUND PORTUGUESE PODENGO",
-"no": "94"
-},
-"POITEVIN": {
-"en": "POITEVIN",
-"no": "24"
-},
-"POLSKI OWCZAREK NIZINNY": {
-"en": "POLISH LOWLAND SHEEPDOG",
-"no": "251"
-},
-"POLSKI OWCZAREK PODHALANSKI": {
-"en": "POLISH TATRA SHEPHERD",
-"no": "252"
-},
-"PORCELAINE": {
-"en": "PORCELAINE",
-"no": "30"
-},
-"POSAVSKI GONIC": {
-"en": "POSAVATZ HOUND",
-"no": "154"
-},
-"PRAZSKY KRYSARIK": {
-"en": "PRAGUE RATTER",
-"no": "363"
-},
-"PRESA CANARIO": {
-"en": "PRESA CANARIO",
-"no": "346"
-},
-"PUDELPOINTER": {
-"en": "PUDELPOINTER",
-"no": "216"
-},
-"PUG": {
-"en": "PUG",
-"no": "253"
-},
-"PULI": {
-"en": "PULI",
-"no": "55"
-},
-"PUMI": {
-"en": "PUMI",
-"no": "56"
-},
-"RAFEIRO DO ALENTEJO": {
-"en": "RAFEIRO OF ALENTEJO",
-"no": "96"
-},
-"RASTREADOR BRASILEIRO": {
-"en": "BRAZILIAN TRACKER",
-"no": "275"
-},
-"RATONERO BODEGUERO ANDALUZ": {
-"en": "ANDALUSIAN TERRIER SHERRY TERRIER",
-"no": "371"
-},
-"RHODESIAN RIDGEBACK": {
-"en": "RHODESIAN RIDGEBACK",
-"no": "146"
-},
-"RIESENSCHNAUZER": {
-"en": "GIANT SCHNAUZER",
-"no": "181"
-},
-"ROTTWEILER": {
-"en": "ROTTWEILER",
-"no": "147"
-},
-"RUSSKAYA PSOVAYA BORZAYA": {
-"en": "BORZOI RUSSIAN HUNTING SIGHTHOUND",
-"no": "193"
-},
-"RUSSKIY TCHIORNY TERRIER": {
-"en": "RUSSIAN BLACK TERRIER",
-"no": "327"
-},
-"RUSSKIY TOY": {
-"en": "RUSSIAN TOY",
-"no": "352"
-},
-"RUSSKO-EVROPEÏSKAÏA LAÏKA": {
-"en": "RUSSIAN EUROPEAN LAIKA",
-"no": "304"
-},
-"RÖVIDSZÖRÜ MAGYAR VIZSLA": {
-"en": "HUNGARIAN SHORT HAIRED POINTER VIZSLA",
-"no": "57"
-},
-"SAARLOOSWOLFHOND": {
-"en": "SAARLOOS WOLFHOND",
-"no": "311"
-},
-"SABUESO ESPAÑOL": {
-"en": "SPANISH HOUND",
-"no": "204"
-},
-"SABUESO FINO COLOMBIANO": {
-"en": "COLOMBIAN FINO HOUND",
-"no": "376"
-},
-"SALUKI": {
-"en": "SALUKI",
-"no": "269"
-},
-"SAMOIEDSKAÏA SABAKA": {
-"en": "SAMOYED",
-"no": "212"
-},
-"SCHILLERSTÖVARE": {
-"en": "SCHILLERSTOVARE",
-"no": "131"
-},
-"SCHIPPERKE": {
-"en": "SCHIPPERKE",
-"no": "83"
-},
-"SCHNAUZER": {
-"en": "SCHNAUZER",
-"no": "182"
-},
-"SCHWEIZER  NIEDERLAUFHUND": {
-"en": "SMALL SWISS HOUND",
-"no": "60"
-},
-"SCHWEIZER LAUFHUND - CHIEN COURANT SUISSE": {
-"en": "SWISS HOUND",
-"no": "59"
-},
-"SCOTTISH TERRIER": {
-"en": "SCOTTISH TERRIER",
-"no": "73"
-},
-"SEALYHAM TERRIER": {
-"en": "SEALYHAM TERRIER",
-"no": "74"
-},
-"SEGUGIO DELL'APPENNINO": {
-"en": "APPENNINE HOUND ITALIAN HARE HUNTING DOG",
-"no": "375"
-},
-"SEGUGIO ITALIANO A PELO FORTE": {
-"en": "ITALIAN ROUGH HAIRED SEGUGIO",
-"no": "198"
-},
-"SEGUGIO ITALIANO A PELO RASO": {
-"en": "ITALIAN SHORT HAIRED SEGUGIO",
-"no": "337"
-},
-"SEGUGIO MAREMMANO": {
-"en": "SEGUGIO MAREMMANO",
-"no": "361"
-},
-"SHAR PEI": {
-"en": "SHAR PEI",
-"no": "309"
-},
-"SHETLAND SHEEPDOG": {
-"en": "SHETLAND SHEEPDOG",
-"no": "88"
-},
-"SHIBA": {
-"en": "SHIBA",
-"no": "257"
-},
-"SHIH TZU": {
-"en": "SHIH TZU",
-"no": "208"
-},
-"SHIKOKU": {
-"en": "SHIKOKU",
-"no": "319"
-},
-"SIBERIAN HUSKY": {
-"en": "SIBERIAN HUSKY",
-"no": "270"
-},
-"SKYE TERRIER": {
-"en": "SKYE TERRIER",
-"no": "75"
-},
-"SLOUGHI": {
-"en": "SLOUGHI",
-"no": "188"
-},
-"SLOVENSKÝ CUVAC": {
-"en": "SLOVAKIAN CHUVACH",
-"no": "142"
-},
-"SLOVENSKÝ HRUBOSRSTÝ STAVAC (OHAR)": {
-"en": "WIREHAIRED SLOVAKIAN POINTER",
-"no": "320"
-},
-"SLOVENSKÝ KOPOV": {
-"en": "SLOVAKIAN HOUND",
-"no": "244"
-},
-"SMÅLANDSSTÖVARE": {
-"en": "SMALANDSSTOVARE",
-"no": "129"
-},
-"SPINONE ITALIANO": {
-"en": "ITALIAN SPINONE",
-"no": "165"
-},
-"SREDNEASIATSKAYA OVTCHARKA": {
-"en": "CENTRAL ASIA SHEPHERD DOG",
-"no": "335"
-},
-"SRPSKI GONIC": {
-"en": "SERBIAN HOUND",
-"no": "150"
-},
-"SRPSKI TROBOJNI GONIC": {
-"en": "SERBIAN TRICOLOUR HOUND",
-"no": "229"
-},
-"ST.BERNHARDSHUND - BERNHARDINER": {
-"en": "ST BERNARD",
-"no": "61"
-},
-"STABIJHOUN": {
-"en": "STABIJHOUN",
-"no": "222"
-},
-"STAFFORDSHIRE BULL TERRIER": {
-"en": "STAFFORDSHIRE BULL TERRIER",
-"no": "76"
-},
-"STEIRISCHE RAUHHAARBRACKE": {
-"en": "COARSE HAIRED STYRIAN HOUND",
-"no": "62"
-},
-"SUOMENAJOKOIRA": {
-"en": "FINNISH HOUND",
-"no": "51"
-},
-"SUOMENLAPINKOIRA": {
-"en": "FINNISH LAPPONIAN DOG",
-"no": "189"
-},
-"SUOMENPYSTYKORVA": {
-"en": "FINNISH SPITZ",
-"no": "49"
-},
-"SUSSEX SPANIEL": {
-"en": "SUSSEX SPANIEL",
-"no": "127"
-},
-"SVENSK LAPPHUND": {
-"en": "SWEDISH LAPPHUND",
-"no": "135"
-},
-"TAIWAN DOG": {
-"en": "TAIWAN DOG",
-"no": "348"
-},
-"TATRANSKÝ DURIČ": {
-"en": "TATRA HOUND",
-"no": "377"
-},
-"TERRIER BRASILEIRO": {
-"en": "BRAZILIAN TERRIER",
-"no": "341"
-},
-"THAI BANGKAEW DOG": {
-"en": "THAI BANGKAEW DOG",
-"no": "358"
-},
-"THAI RIDGEBACK DOG": {
-"en": "THAI RIDGEBACK DOG",
-"no": "338"
-},
-"TIBETAN SPANIEL": {
-"en": "TIBETAN SPANIEL",
-"no": "231"
-},
-"TIBETAN TERRIER": {
-"en": "TIBETAN TERRIER",
-"no": "209"
-},
-"TIROLER BRACKE": {
-"en": "TYROLEAN HOUND",
-"no": "68"
-},
-"TORNJAK": {
-"en": "BOSNIAN AND HERZEGOVINIAN CROATIAN SHEPHERD DOG",
-"no": "355"
-},
-"TOSA": {
-"en": "TOSA",
-"no": "260"
-},
-"VOLPINO ITALIANO": {
-"en": "ITALIAN VOLPINO",
-"no": "195"
-},
-"VOSTOTCHNO-SIBIRSKAÏA LAÏKA": {
-"en": "EAST SIBERIAN LAIKA",
-"no": "305"
-},
-"VÄSTGÖTASPETS": {
-"en": "SWEDISH VALLHUND",
-"no": "14"
-},
-"WEIMARANER": {
-"en": "WEIMARANER",
-"no": "99"
-},
-"WELSH CORGI (CARDIGAN)": {
-"en": "WELSH CORGI CARDIGAN",
-"no": "38"
-},
-"WELSH CORGI (PEMBROKE)": {
-"en": "WELSH CORGI PEMBROKE",
-"no": "39"
-},
-"WELSH SPRINGER SPANIEL": {
-"en": "WELSH SPRINGER SPANIEL",
-"no": "126"
-},
-"WELSH TERRIER": {
-"en": "WELSH TERRIER",
-"no": "78"
-},
-"WEST HIGHLAND WHITE TERRIER": {
-"en": "WEST HIGHLAND WHITE TERRIER",
-"no": "85"
-},
-"WESTFÄLISCHE DACHSBRACKE": {
-"en": "WESTPHALIAN DACHSBRACKE",
-"no": "100"
-},
-"WETTERHOUN": {
-"en": "WETTERHOUN",
-"no": "221"
-},
-"WHIPPET": {
-"en": "WHIPPET",
-"no": "162"
-},
-"XOLOITZCUINTLE": {
-"en": "XOLOITZCUINTLE",
-"no": "234"
-},
-"YAKUTSKAYA LAIKA": {
-"en": "YAKUTIAN LAIKA",
-"no": "365"
-},
-"YORKSHIRE TERRIER": {
-"en": "YORKSHIRE TERRIER",
-"no": "86"
-},
-"YUZHNORUSSKAYA OVCHARKA": {
-"en": "SOUTH RUSSIAN SHEPHERD DOG",
-"no": "326"
-},
-"ZAPADNO-SIBIRSKAÏA LAÏKA": {
-"en": "WEST SIBERIAN LAIKA",
-"no": "306"
-},
-"ZWERGPINSCHER": {
-"en": "MINIATURE PINSCHER",
-"no": "185"
-},
-"ZWERGSCHNAUZER": {
-"en": "MINIATURE SCHNAUZER",
-"no": "183"
-},
-"ÍSLENSKUR FJÁRHUNDUR": {
-"en": "ICELANDIC SHEEPDOG",
-"no": "289"
-},
-"ÖSTERREICHISCHER PINSCHER": {
-"en": "AUSTRIAN PINSCHER",
-"no": "64"
-}
+ "AFFENPINSCHER": {
+  "en": "AFFENPINSCHER",
+  "no": "186"
+ },
+ "AFGHAN HOUND": {
+  "en": "AFGHAN HOUND",
+  "no": "228"
+ },
+ "AIREDALE TERRIER": {
+  "en": "AIREDALE TERRIER",
+  "no": "7"
+ },
+ "AKITA": {
+  "en": "AKITA",
+  "no": "255"
+ },
+ "ALASKAN MALAMUTE": {
+  "en": "ALASKAN MALAMUTE",
+  "no": "243"
+ },
+ "ALPENLÄNDISCHE DACHSBRACKE": {
+  "en": "ALPINE DACHSBRACKE",
+  "no": "254"
+ },
+ "AMERICAN AKITA": {
+  "en": "AMERICAN AKITA",
+  "no": "344"
+ },
+ "AMERICAN COCKER SPANIEL": {
+  "en": "AMERICAN COCKER SPANIEL",
+  "no": "167"
+ },
+ "AMERICAN FOXHOUND": {
+  "en": "AMERICAN FOXHOUND",
+  "no": "303",
+  "wt": true
+ },
+ "AMERICAN STAFFORDSHIRE TERRIER": {
+  "en": "AMERICAN STAFFORDSHIRE TERRIER",
+  "no": "286"
+ },
+ "AMERICAN WATER SPANIEL": {
+  "en": "AMERICAN WATER SPANIEL",
+  "no": "301"
+ },
+ "ANGLO-FRANÇAIS DE PETITE VENERIE": {
+  "en": "MEDIUM SIZED ANGLO FRENCH HOUND",
+  "no": "325"
+ },
+ "ANJING KINTAMANI-BALI": {
+  "en": "KINTAMANI BALI DOG",
+  "no": "362"
+ },
+ "APPENZELLER SENNENHUND": {
+  "en": "APPENZELL CATTLE DOG",
+  "no": "46"
+ },
+ "ARIEGEOIS": {
+  "en": "ARIEGEOIS",
+  "no": "20"
+ },
+ "AUSTRALIAN CATTLE DOG": {
+  "en": "AUSTRALIAN CATTLE DOG",
+  "no": "287"
+ },
+ "AUSTRALIAN KELPIE": {
+  "en": "AUSTRALIAN KELPIE",
+  "no": "293",
+  "wt": true
+ },
+ "AUSTRALIAN SHEPHERD": {
+  "en": "AUSTRALIAN SHEPHERD",
+  "no": "342"
+ },
+ "AUSTRALIAN SILKY TERRIER": {
+  "en": "AUSTRALIAN SILKY TERRIER",
+  "no": "236"
+ },
+ "AUSTRALIAN STUMPY TAIL CATTLE DOG": {
+  "en": "AUSTRALIAN STUMPY TAIL CATTLE DOG",
+  "no": "351"
+ },
+ "AUSTRALIAN TERRIER": {
+  "en": "AUSTRALIAN TERRIER",
+  "no": "8"
+ },
+ "AZAWAKH": {
+  "en": "AZAWAKH",
+  "no": "307"
+ },
+ "AÏDI (CHIEN DE MONTAGNE DE L'ATLAS)": {
+  "en": "ATLAS MOUNTAIN DOG AIDI",
+  "no": "247"
+ },
+ "BARBET": {
+  "en": "FRENCH WATER DOG",
+  "no": "105"
+ },
+ "BASENJI": {
+  "en": "BASENJI",
+  "no": "43"
+ },
+ "BASSET ARTESIEN NORMAND": {
+  "en": "NORMAN ARTESIEN BASSET",
+  "no": "34"
+ },
+ "BASSET BLEU DE GASCOGNE": {
+  "en": "BLUE GASCONY BASSET",
+  "no": "35"
+ },
+ "BASSET FAUVE DE BRETAGNE": {
+  "en": "BASSET FAUVE DE BRETAGNE",
+  "no": "36"
+ },
+ "BASSET HOUND": {
+  "en": "BASSET HOUND",
+  "no": "163",
+  "wt": true
+ },
+ "BAYERISCHER GEBIRGSSCHWEISSHUND": {
+  "en": "BAVARIAN MOUNTAIN SCENT HOUND",
+  "no": "217"
+ },
+ "BEAGLE": {
+  "en": "BEAGLE",
+  "no": "161",
+  "wt": true
+ },
+ "BEAGLE-HARRIER": {
+  "en": "BEAGLE HARRIER",
+  "no": "290"
+ },
+ "BEARDED COLLIE": {
+  "en": "BEARDED COLLIE",
+  "no": "271"
+ },
+ "BEDLINGTON TERRIER": {
+  "en": "BEDLINGTON TERRIER",
+  "no": "9"
+ },
+ "BERGER BLANC SUISSE": {
+  "en": "WHITE SWISS SHEPHERD DOG",
+  "no": "347"
+ },
+ "BERGER DE BEAUCE": {
+  "en": "BEAUCE SHEEPDOG",
+  "no": "44",
+  "wt": true
+ },
+ "BERGER DE BRIE": {
+  "en": "BRIARD",
+  "no": "113",
+  "wt": true
+ },
+ "BERGER DE PICARDIE": {
+  "en": "PICARDY SHEEPDOG",
+  "no": "176"
+ },
+ "BERNER SENNENHUND": {
+  "en": "BERNESE MOUNTAIN DOG",
+  "no": "45"
+ },
+ "BICHON A POIL FRISE": {
+  "en": "BICHON FRISE",
+  "no": "215"
+ },
+ "BICHON HAVANAIS": {
+  "en": "HAVANESE",
+  "no": "250"
+ },
+ "BILLY": {
+  "en": "BILLY",
+  "no": "25"
+ },
+ "BLACK AND TAN COONHOUND": {
+  "en": "BLACK AND TAN COONHOUND",
+  "no": "300"
+ },
+ "BOLOGNESE": {
+  "en": "BOLOGNESE",
+  "no": "196"
+ },
+ "BORDER COLLIE": {
+  "en": "BORDER COLLIE",
+  "no": "297",
+  "wt": true
+ },
+ "BORDER TERRIER": {
+  "en": "BORDER TERRIER",
+  "no": "10"
+ },
+ "BOSANSKI OSTRODLAKI GONIC-BARAK": {
+  "en": "BOSNIAN BROKEN HAIRED HOUND CALLED BARAK",
+  "no": "155"
+ },
+ "BOSTON TERRIER": {
+  "en": "BOSTON TERRIER",
+  "no": "140"
+ },
+ "BOULEDOGUE FRANÇAIS": {
+  "en": "FRENCH BULLDOG",
+  "no": "101"
+ },
+ "BOUVIER DES ARDENNES": {
+  "en": "BOUVIER DES ARDENNES",
+  "no": "171"
+ },
+ "BOUVIER DES FLANDRES-VLAAMSE KOEHOND": {
+  "en": "BOUVIER DES FLANDRES",
+  "no": "191",
+  "wt": true
+ },
+ "BRACCO ITALIANO": {
+  "en": "ITALIAN POINTING DOG",
+  "no": "202",
+  "wt": true
+ },
+ "BRANDLBRACKE - (VIERÄUGL)": {
+  "en": "AUSTRIAN BLACK AND TAN HOUND",
+  "no": "63"
+ },
+ "BRAQUE D'AUVERGNE": {
+  "en": "AUVERGNE POINTER",
+  "no": "180"
+ },
+ "BRAQUE DE L'ARIÈGE": {
+  "en": "ARIEGE POINTING DOG",
+  "no": "177"
+ },
+ "BRAQUE DU BOURBONNAIS": {
+  "en": "BOURBONNAIS POINTING DOG",
+  "no": "179"
+ },
+ "BRAQUE FRANÇAIS - TYPE GASCOGNE": {
+  "en": "FRENCH POINTING DOG GASCOGNE TYPE",
+  "no": "133"
+ },
+ "BRAQUE FRANÇAIS - TYPE PYRENEES": {
+  "en": "FRENCH POINTING DOG PYRENEAN TYPE",
+  "no": "134"
+ },
+ "BRAQUE SAINT-GERMAIN": {
+  "en": "SAINT GERMAIN POINTER",
+  "no": "115"
+ },
+ "BRIQUET GRIFFON VENDEEN": {
+  "en": "BRIQUET GRIFFON VENDEEN",
+  "no": "19"
+ },
+ "BROHOLMER": {
+  "en": "BROHOLMER",
+  "no": "315"
+ },
+ "BULDOGUE CAMPEIRO": {
+  "en": "BRAZILIAN CAMPEIRO BULLDOG",
+  "no": "374"
+ },
+ "BULL TERRIER": {
+  "en": "BULL TERRIER",
+  "no": "11"
+ },
+ "BULLDOG": {
+  "en": "BULLDOG",
+  "no": "149"
+ },
+ "BULLMASTIFF": {
+  "en": "BULLMASTIFF",
+  "no": "157"
+ },
+ "CA DE BESTIAR": {
+  "en": "MAJORCA SHEPHERD DOG",
+  "no": "321"
+ },
+ "CAIRN TERRIER": {
+  "en": "CAIRN TERRIER",
+  "no": "4"
+ },
+ "CANAAN DOG": {
+  "en": "CANAAN DOG",
+  "no": "273"
+ },
+ "CANADIAN ESKIMO DOG": {
+  "en": "CANADIAN ESKIMO DOG",
+  "no": "211"
+ },
+ "CANE CORSO ITALIANO": {
+  "en": "ITALIAN CANE CORSO",
+  "no": "343",
+  "wt": true
+ },
+ "CANE DA PASTORE ABRUZZESE MAREMMANO": {
+  "en": "ABRUZZES AND MAREMMA SHEPHERD DOG",
+  "no": "201"
+ },
+ "CANE DA PASTORE BERGAMASCO": {
+  "en": "BERGAMASCO SHEPHERD DOG",
+  "no": "194"
+ },
+ "CANICHE": {
+  "en": "POODLE",
+  "no": "172"
+ },
+ "CAVALIER KING CHARLES SPANIEL": {
+  "en": "CAVALIER KING CHARLES SPANIEL",
+  "no": "136"
+ },
+ "CESKOSLOVENSKÝ VLCIAK": {
+  "en": "CZECHOSLOVAKIAN WOLFDOG",
+  "no": "332",
+  "wt": true
+ },
+ "CESKÝ FOUSEK": {
+  "en": "BOHEMIAN WIRE HAIRED POINTING GRIFFON",
+  "no": "245"
+ },
+ "CESKÝ TERIER": {
+  "en": "CZECH TERRIER",
+  "no": "246"
+ },
+ "CHART POLSKI": {
+  "en": "POLISH GREYHOUND",
+  "no": "333"
+ },
+ "CHESAPEAKE BAY RETRIEVER": {
+  "en": "CHESAPEAKE BAY RETRIEVER",
+  "no": "263",
+  "wt": true
+ },
+ "CHIEN D'ARTOIS": {
+  "en": "ARTOIS HOUND",
+  "no": "28"
+ },
+ "CHIEN DE BERGER BELGE": {
+  "en": "BELGIAN SHEPHERD DOG",
+  "no": "15",
+  "wt": true
+ },
+ "CHIEN DE BERGER DES PYRENEES A FACE RASE": {
+  "en": "PYRENEAN SHEEPDOG SMOOTH FACED",
+  "no": "138",
+  "wt": true
+ },
+ "CHIEN DE BERGER DES PYRENEES A POIL LONG": {
+  "en": "LONG HAIRED PYRENEAN SHEEPDOG",
+  "no": "141",
+  "wt": true
+ },
+ "CHIEN DE MONTAGNE DES PYRENEES": {
+  "en": "PYRENEAN MOUNTAIN DOG",
+  "no": "137"
+ },
+ "CHIEN DE SAINT HUBERT": {
+  "en": "BLOODHOUND",
+  "no": "84",
+  "wt": true
+ },
+ "CHIHUAHUEÑO": {
+  "en": "CHIHUAHUA",
+  "no": "218"
+ },
+ "CHIN": {
+  "en": "JAPANESE CHIN",
+  "no": "206"
+ },
+ "CHINESE CRESTED DOG": {
+  "en": "CHINESE CRESTED DOG",
+  "no": "288"
+ },
+ "CHODSKÝ PES": {
+  "en": "BOHEMIAN SHEPHERD DOG",
+  "no": "364"
+ },
+ "CHOW CHOW": {
+  "en": "CHOW CHOW",
+  "no": "205"
+ },
+ "CIMARRÓN URUGUAYO": {
+  "en": "CIMARRON URUGUAYO",
+  "no": "353"
+ },
+ "CIOBANESC ROMÂNESC CARPATIN": {
+  "en": "ROMANIAN CARPATHIAN SHEPHERD DOG",
+  "no": "350"
+ },
+ "CIOBANESC ROMÂNESC DE BUCOVINA": {
+  "en": "ROMANIAN BUCOVINA SHEPHERD",
+  "no": "357"
+ },
+ "CIOBANESC ROMÂNESC MIORITIC": {
+  "en": "ROMANIAN MIORITIC SHEPHERD DOG",
+  "no": "349"
+ },
+ "CIOBĂNESC ROMÂNESC CORB": {
+  "en": "ROMANIAN RAVEN SHEPHERD DOG",
+  "no": "373"
+ },
+ "CIRNECO DELL'ETNA": {
+  "en": "CIRNECO DELL ETNA",
+  "no": "199",
+  "wt": true
+ },
+ "CLUMBER SPANIEL": {
+  "en": "CLUMBER SPANIEL",
+  "no": "109",
+  "wt": true
+ },
+ "COLLIE ROUGH": {
+  "en": "COLLIE ROUGH",
+  "no": "156"
+ },
+ "COLLIE SMOOTH": {
+  "en": "COLLIE SMOOTH",
+  "no": "296"
+ },
+ "CONTINENTAL BULLDOG": {
+  "en": "CONTINENTAL BULLDOG",
+  "no": "369"
+ },
+ "COTON DE TULEAR": {
+  "en": "COTON DE TULEAR",
+  "no": "283"
+ },
+ "CRNOGORSKI PLANINSKI GONIC": {
+  "en": "MONTENEGRIN MOUNTAIN HOUND",
+  "no": "279"
+ },
+ "CURLY COATED RETRIEVER": {
+  "en": "CURLY COATED RETRIEVER",
+  "no": "110",
+  "wt": true
+ },
+ "CÃO DA SERRA DA ESTRELA": {
+  "en": "ESTRELA MOUNTAIN DOG",
+  "no": "173"
+ },
+ "CÃO DA SERRA DE AIRES": {
+  "en": "PORTUGUESE SHEEPDOG",
+  "no": "93"
+ },
+ "CÃO DE CASTRO LABOREIRO": {
+  "en": "CASTRO LABOREIRO DOG",
+  "no": "170"
+ },
+ "CÃO DE GADO TRANSMONTANO": {
+  "en": "TRANSMONTANO MASTIFF",
+  "no": "368"
+ },
+ "CÃO DE ÁGUA PORTUGUÊS": {
+  "en": "PORTUGUESE WATER DOG",
+  "no": "37"
+ },
+ "CÃO FILA DE SÃO MIGUEL": {
+  "en": "SAINT MIGUEL CATTLE DOG",
+  "no": "340"
+ },
+ "DACHSHUND": {
+  "en": "DACHSHUND",
+  "no": "148",
+  "wt": true
+ },
+ "DALMATINSKI PAS": {
+  "en": "DALMATIAN",
+  "no": "153"
+ },
+ "DANDIE DINMONT TERRIER": {
+  "en": "DANDIE DINMONT TERRIER",
+  "no": "168"
+ },
+ "DANSK-SVENSK GÅRDSHUND": {
+  "en": "DANISH SWEDISH FARMDOG",
+  "no": "356"
+ },
+ "DEERHOUND": {
+  "en": "DEERHOUND",
+  "no": "164"
+ },
+ "DEUTSCH DRAHTHAAR": {
+  "en": "GERMAN WIRE HAIRED POINTING DOG",
+  "no": "98",
+  "wt": true
+ },
+ "DEUTSCH KURZHAAR": {
+  "en": "GERMAN SHORT HAIRED POINTING DOG",
+  "no": "119",
+  "wt": true
+ },
+ "DEUTSCH LANGHAAR": {
+  "en": "DEUTSCH LANGHAAR",
+  "no": "117"
+ },
+ "DEUTSCH STICHELHAAR": {
+  "en": "DEUTSCH STICHELHAAR",
+  "no": "232"
+ },
+ "DEUTSCHE BRACKE": {
+  "en": "GERMAN HOUND",
+  "no": "299"
+ },
+ "DEUTSCHE DOGGE": {
+  "en": "GREAT DANE",
+  "no": "235"
+ },
+ "DEUTSCHER BOXER": {
+  "en": "BOXER",
+  "no": "144",
+  "wt": true
+ },
+ "DEUTSCHER JAGDTERRIER": {
+  "en": "GERMAN HUNTING TERRIER",
+  "no": "103",
+  "wt": true
+ },
+ "DEUTSCHER PINSCHER": {
+  "en": "GERMAN PINSCHER",
+  "no": "184"
+ },
+ "DEUTSCHER SCHÄFERHUND": {
+  "en": "GERMAN SHEPHERD DOG",
+  "no": "166",
+  "wt": true
+ },
+ "DEUTSCHER SPITZ": {
+  "en": "GERMAN SPITZ",
+  "no": "97"
+ },
+ "DEUTSCHER WACHTELHUND": {
+  "en": "GERMAN SPANIEL",
+  "no": "104"
+ },
+ "DO-KHYI": {
+  "en": "TIBETAN MASTIFF",
+  "no": "230"
+ },
+ "DOBERMANN": {
+  "en": "DOBERMANN",
+  "no": "143",
+  "wt": true
+ },
+ "DOGO ARGENTINO": {
+  "en": "DOGO ARGENTINO",
+  "no": "292"
+ },
+ "DOGUE DE BORDEAUX": {
+  "en": "DOGUE DE BORDEAUX",
+  "no": "116"
+ },
+ "DRENTSCHE PATRIJSHOND": {
+  "en": "DRENTSCHE PARTRIDGE DOG",
+  "no": "224"
+ },
+ "DREVER": {
+  "en": "DREVER",
+  "no": "130"
+ },
+ "DRÓTZÖRÜ  MAGYAR VIZSLA": {
+  "en": "HUNGARIAN WIRE HAIRED POINTER",
+  "no": "239"
+ },
+ "DUNKER": {
+  "en": "NORWEGIAN HOUND",
+  "no": "203"
+ },
+ "EESTI HAGIJAS": {
+  "en": "ESTONIAN HOUND",
+  "no": "366"
+ },
+ "ENGLISH COCKER SPANIEL": {
+  "en": "ENGLISH COCKER SPANIEL",
+  "no": "5",
+  "wt": true
+ },
+ "ENGLISH FOXHOUND": {
+  "en": "ENGLISH FOXHOUND",
+  "no": "159"
+ },
+ "ENGLISH POINTER": {
+  "en": "ENGLISH POINTER",
+  "no": "1",
+  "wt": true
+ },
+ "ENGLISH SETTER": {
+  "en": "ENGLISH SETTER",
+  "no": "2",
+  "wt": true
+ },
+ "ENGLISH SPRINGER SPANIEL": {
+  "en": "ENGLISH SPRINGER SPANIEL",
+  "no": "125",
+  "wt": true
+ },
+ "ENGLISH TOY TERRIER": {
+  "en": "ENGLISH TOY TERRIER BLACK TAN",
+  "no": "13"
+ },
+ "ENTLEBUCHER SENNENHUND": {
+  "en": "ENTLEBUCH CATTLE DOG",
+  "no": "47"
+ },
+ "EPAGNEUL BLEU DE PICARDIE": {
+  "en": "BLUE PICARDY SPANIEL",
+  "no": "106"
+ },
+ "EPAGNEUL BRETON": {
+  "en": "BRITTANY SPANIEL",
+  "no": "95",
+  "wt": true
+ },
+ "EPAGNEUL DE PONT-AUDEMER": {
+  "en": "PONT AUDEMER SPANIEL",
+  "no": "114"
+ },
+ "EPAGNEUL FRANÇAIS": {
+  "en": "FRENCH SPANIEL",
+  "no": "175"
+ },
+ "EPAGNEUL NAIN CONTINENTAL": {
+  "en": "CONTINENTAL TOY SPANIEL",
+  "no": "77"
+ },
+ "EPAGNEUL PICARD": {
+  "en": "PICARDY SPANIEL",
+  "no": "108"
+ },
+ "ERDÉLYI KOPÓ": {
+  "en": "HUNGARIAN HOUND TRANSYLVANIAN SCENT HOUND",
+  "no": "241"
+ },
+ "EURASIER": {
+  "en": "EURASIAN",
+  "no": "291"
+ },
+ "FIELD SPANIEL": {
+  "en": "FIELD SPANIEL",
+  "no": "123",
+  "wt": true
+ },
+ "FILA BRASILEIRO": {
+  "en": "FILA BRASILEIRO",
+  "no": "225"
+ },
+ "FLAT COATED RETRIEVER": {
+  "en": "FLAT COATED RETRIEVER",
+  "no": "121",
+  "wt": true
+ },
+ "FOX TERRIER (SMOOTH)": {
+  "en": "FOX TERRIER SMOOTH",
+  "no": "12"
+ },
+ "FOX TERRIER (WIRE)": {
+  "en": "FOX TERRIER WIRE",
+  "no": "169"
+ },
+ "FRANÇAIS BLANC ET NOIR": {
+  "en": "FRENCH WHITE BLACK HOUND",
+  "no": "220"
+ },
+ "FRANÇAIS BLANC ET ORANGE": {
+  "en": "FRENCH WHITE AND ORANGE HOUND",
+  "no": "316"
+ },
+ "FRANÇAIS TRICOLORE": {
+  "en": "FRENCH TRICOLOUR HOUND",
+  "no": "219"
+ },
+ "GALGO ESPAÑOL": {
+  "en": "SPANISH GREYHOUND",
+  "no": "285"
+ },
+ "GAMMEL DANSK HØNSEHUND": {
+  "en": "OLD DANISH POINTING DOG",
+  "no": "281"
+ },
+ "GASCON SAINTONGEOIS": {
+  "en": "GASCON SAINTONGEOIS",
+  "no": "21"
+ },
+ "GOLDEN RETRIEVER": {
+  "en": "GOLDEN RETRIEVER",
+  "no": "111",
+  "wt": true
+ },
+ "GONCZY POLSKI": {
+  "en": "POLISH HUNTING DOG",
+  "no": "354"
+ },
+ "GORDON SETTER": {
+  "en": "GORDON SETTER",
+  "no": "6",
+  "wt": true
+ },
+ "GOS D'ATURA CATALÀ": {
+  "en": "CATALAN SHEEPDOG",
+  "no": "87"
+ },
+ "GOS RATER VALENCIÀ": {
+  "en": "VALENCIAN TERRIER",
+  "no": "370"
+ },
+ "GRAND ANGLO-FRANÇAIS BLANC ET NOIR": {
+  "en": "GREAT ANGLO FRENCH WHITE AND BLACK HOUND",
+  "no": "323"
+ },
+ "GRAND ANGLO-FRANÇAIS BLANC ET ORANGE": {
+  "en": "GREAT ANGLO FRENCH WHITE ORANGE HOUND",
+  "no": "324"
+ },
+ "GRAND ANGLO-FRANÇAIS TRICOLORE": {
+  "en": "GREAT ANGLO FRENCH TRICOLOUR HOUND",
+  "no": "322"
+ },
+ "GRAND BASSET GRIFFON VENDEEN": {
+  "en": "GRAND BASSET GRIFFON VENDEEN",
+  "no": "33",
+  "wt": true
+ },
+ "GRAND BLEU DE GASCOGNE": {
+  "en": "GREAT GASCONY BLUE",
+  "no": "22"
+ },
+ "GRAND GRIFFON VENDEEN": {
+  "en": "GRAND GRIFFON VENDEEN",
+  "no": "282"
+ },
+ "GREYHOUND": {
+  "en": "GREYHOUND",
+  "no": "158"
+ },
+ "GRIFFON A POIL DUR KORTHALS": {
+  "en": "WIRE HAIRED POINTING GRIFFON KORTHALS",
+  "no": "107"
+ },
+ "GRIFFON BELGE": {
+  "en": "GRIFFON BELGE",
+  "no": "81"
+ },
+ "GRIFFON BLEU DE GASCOGNE": {
+  "en": "BLUE GASCONY GRIFFON",
+  "no": "32"
+ },
+ "GRIFFON BRUXELLOIS": {
+  "en": "GRIFFON BRUXELLOIS",
+  "no": "80"
+ },
+ "GRIFFON FAUVE DE BRETAGNE": {
+  "en": "FAWN BRITTANY GRIFFON",
+  "no": "66"
+ },
+ "GRIFFON NIVERNAIS": {
+  "en": "GRIFFON NIVERNAIS",
+  "no": "17"
+ },
+ "GROSSER MÜNSTERLÄNDER VORSTEHHUND": {
+  "en": "LARGE MUNSTERLANDER",
+  "no": "118",
+  "wt": true
+ },
+ "GROSSER SCHWEIZER SENNENHUND": {
+  "en": "GREAT SWISS MOUNTAIN DOG",
+  "no": "58"
+ },
+ "GRØNLANDSHUND": {
+  "en": "GREENLAND DOG",
+  "no": "274",
+  "wt": true
+ },
+ "HALDENSTØVER": {
+  "en": "HALDEN HOUND",
+  "no": "267"
+ },
+ "HAMILTONSTÖVARE": {
+  "en": "HAMILTONSTOVARE",
+  "no": "132"
+ },
+ "HANNOVERSCHER SCHWEISSHUND": {
+  "en": "HANOVERIAN SCENT HOUND",
+  "no": "213"
+ },
+ "HARRIER": {
+  "en": "HARRIER",
+  "no": "295",
+  "wt": true
+ },
+ "HELLINIKOS ICHNILATIS": {
+  "en": "HELLENIC HOUND",
+  "no": "214"
+ },
+ "HOKKAIDO": {
+  "en": "HOKKAIDO",
+  "no": "261"
+ },
+ "HOLLANDSE HERDERSHOND": {
+  "en": "DUTCH SHEPHERD DOG",
+  "no": "223",
+  "wt": true
+ },
+ "HOLLANDSE SMOUSHOND": {
+  "en": "DUTCH SMOUSHOND",
+  "no": "308"
+ },
+ "HOVAWART": {
+  "en": "HOVAWART",
+  "no": "190"
+ },
+ "HRVATSKI OVCAR": {
+  "en": "CROATIAN SHEPHERD DOG",
+  "no": "277"
+ },
+ "HYGENHUND": {
+  "en": "HYGEN HOUND",
+  "no": "266"
+ },
+ "IRISH GLEN OF IMAAL TERRIER": {
+  "en": "IRISH GLEN OF IMAAL TERRIER",
+  "no": "302"
+ },
+ "IRISH RED AND WHITE SETTER": {
+  "en": "IRISH RED AND WHITE SETTER",
+  "no": "330",
+  "wt": true
+ },
+ "IRISH RED SETTER": {
+  "en": "IRISH RED SETTER",
+  "no": "120",
+  "wt": true
+ },
+ "IRISH SOFT COATED WHEATEN TERRIER": {
+  "en": "IRISH SOFT COATED WHEATEN TERRIER",
+  "no": "40"
+ },
+ "IRISH TERRIER": {
+  "en": "IRISH TERRIER",
+  "no": "139"
+ },
+ "IRISH WATER SPANIEL": {
+  "en": "IRISH WATER SPANIEL",
+  "no": "124",
+  "wt": true
+ },
+ "IRISH WOLFHOUND": {
+  "en": "IRISH WOLFHOUND",
+  "no": "160"
+ },
+ "ISTARSKI  OSTRODLAKI  GONIC": {
+  "en": "ISTRIAN WIRE HAIRED HOUND",
+  "no": "152"
+ },
+ "ISTARSKI KRATKODLAKI GONIC": {
+  "en": "ISTRIAN SHORT HAIRED HOUND",
+  "no": "151"
+ },
+ "JACK RUSSELL TERRIER": {
+  "en": "JACK RUSSELL TERRIER",
+  "no": "345"
+ },
+ "JUGOSLOVENSKI OVCARSKI PAS-SARPLANINAC": {
+  "en": "YUGOSLAVIAN SHEPHERD DOG SHARPLANINA",
+  "no": "41"
+ },
+ "JÄMTHUND": {
+  "en": "JAMTHUND",
+  "no": "42"
+ },
+ "KAI": {
+  "en": "KAI",
+  "no": "317"
+ },
+ "KANGAL ÇOBAN KÖPEGI": {
+  "en": "KANGAL SHEPHERD DOG",
+  "no": "331"
+ },
+ "KARJALANKARHUKOIRA": {
+  "en": "KARELIAN BEAR DOG",
+  "no": "48"
+ },
+ "KAVKAZSKAÏA OVTCHARKA": {
+  "en": "CAUCASIAN SHEPHERD DOG",
+  "no": "328"
+ },
+ "KAZAKH TAZY": {
+  "en": "KAZAKH TAZY",
+  "no": "372"
+ },
+ "KERRY BLUE TERRIER": {
+  "en": "KERRY BLUE TERRIER",
+  "no": "3"
+ },
+ "KING CHARLES SPANIEL": {
+  "en": "KING CHARLES SPANIEL",
+  "no": "128"
+ },
+ "KISHU": {
+  "en": "KISHU",
+  "no": "318"
+ },
+ "KLEINER MÜNSTERLÄNDER": {
+  "en": "KLEINER MUNSTERLANDER",
+  "no": "102",
+  "wt": true
+ },
+ "KOMONDOR": {
+  "en": "KOMONDOR",
+  "no": "53"
+ },
+ "KOREA JINDO DOG": {
+  "en": "KOREA JINDO DOG",
+  "no": "334"
+ },
+ "KRASKI OVCAR": {
+  "en": "KARST SHEPHERD DOG",
+  "no": "278"
+ },
+ "KROMFOHRLÄNDER": {
+  "en": "KROMFOHRLANDER",
+  "no": "192"
+ },
+ "KUVASZ": {
+  "en": "KUVASZ",
+  "no": "54"
+ },
+ "LABRADOR RETRIEVER": {
+  "en": "LABRADOR RETRIEVER",
+  "no": "122",
+  "wt": true
+ },
+ "LAGOTTO ROMAGNOLO": {
+  "en": "ROMAGNA WATER DOG",
+  "no": "298"
+ },
+ "LAKELAND TERRIER": {
+  "en": "LAKELAND TERRIER",
+  "no": "70"
+ },
+ "LANCASHIRE HEELER": {
+  "en": "LANCASHIRE HEELER",
+  "no": "360"
+ },
+ "LANDSEER (EUROPÄISCH-KONTINENTALER TYP)": {
+  "en": "LANDSEER EUROPEAN CONTINENTAL TYPE",
+  "no": "226"
+ },
+ "LAPINPOROKOIRA": {
+  "en": "LAPPONIAN HERDER",
+  "no": "284"
+ },
+ "LEONBERGER": {
+  "en": "LEONBERGER",
+  "no": "145"
+ },
+ "LHASA APSO": {
+  "en": "LHASA APSO",
+  "no": "227"
+ },
+ "MACEDONIAN SHEPHERD DOG KARAMAN": {
+  "en": "MACEDONIAN SHEPHERD DOG KARAMAN",
+  "no": "378"
+ },
+ "MAGYAR AGAR": {
+  "en": "HUNGARIAN GREYHOUND",
+  "no": "240"
+ },
+ "MALTESE": {
+  "en": "MALTESE",
+  "no": "65"
+ },
+ "MANCHESTER TERRIER": {
+  "en": "MANCHESTER TERRIER",
+  "no": "71"
+ },
+ "MASTIFF": {
+  "en": "MASTIFF",
+  "no": "264"
+ },
+ "MASTINO NAPOLETANO": {
+  "en": "NEAPOLITAN MASTIFF",
+  "no": "197"
+ },
+ "MASTÍN DEL PIRINEO": {
+  "en": "PYRENEAN MASTIFF",
+  "no": "92"
+ },
+ "MASTÍN ESPAÑOL": {
+  "en": "SPANISH MASTIFF",
+  "no": "91"
+ },
+ "MINIATURE AMERICAN SHEPHERD": {
+  "en": "MINIATURE AMERICAN SHEPHERD",
+  "no": "367"
+ },
+ "MINIATURE BULL TERRIER": {
+  "en": "MINIATURE BULL TERRIER",
+  "no": "359"
+ },
+ "MUDI": {
+  "en": "MUDI",
+  "no": "238"
+ },
+ "NEDERLANDSE KOOIKERHONDJE": {
+  "en": "NEDERLANDSE KOOIKERHONDJE",
+  "no": "314"
+ },
+ "NEDERLANDSE SCHAPENDOES": {
+  "en": "DUTCH SCHAPENDOES",
+  "no": "313"
+ },
+ "NEWFOUNDLAND": {
+  "en": "NEWFOUNDLAND",
+  "no": "50"
+ },
+ "NIHON SUPITTSU": {
+  "en": "JAPANESE SPITZ",
+  "no": "262"
+ },
+ "NIHON TERIA": {
+  "en": "JAPANESE TERRIER",
+  "no": "259"
+ },
+ "NORFOLK TERRIER": {
+  "en": "NORFOLK TERRIER",
+  "no": "272"
+ },
+ "NORRBOTTENSPETS": {
+  "en": "NORRBOTTENSPITZ",
+  "no": "276"
+ },
+ "NORSK BUHUND": {
+  "en": "NORWEGIAN BUHUND",
+  "no": "237"
+ },
+ "NORSK ELGHUND GRÅ": {
+  "en": "NORWEGIAN ELKHOUND GREY",
+  "no": "242"
+ },
+ "NORSK ELGHUND SORT": {
+  "en": "NORWEGIAN ELKHOUND BLACK",
+  "no": "268"
+ },
+ "NORSK LUNDEHUND": {
+  "en": "NORWEGIAN LUNDEHUND",
+  "no": "265"
+ },
+ "NORWICH TERRIER": {
+  "en": "NORWICH TERRIER",
+  "no": "72"
+ },
+ "NOVA SCOTIA DUCK TOLLING RETRIEVER": {
+  "en": "NOVA SCOTIA DUCK TOLLING RETRIEVER",
+  "no": "312",
+  "wt": true
+ },
+ "OGAR POLSKI": {
+  "en": "POLISH HOUND",
+  "no": "52"
+ },
+ "OLD ENGLISH SHEEPDOG": {
+  "en": "OLD ENGLISH SHEEPDOG",
+  "no": "16"
+ },
+ "OTTERHOUND": {
+  "en": "OTTERHOUND",
+  "no": "294"
+ },
+ "PARSON RUSSELL TERRIER": {
+  "en": "PARSON RUSSELL TERRIER",
+  "no": "339"
+ },
+ "PEKINGESE": {
+  "en": "PEKINGESE",
+  "no": "207"
+ },
+ "PERDIGUEIRO PORTUGUÊS": {
+  "en": "PORTUGUESE POINTING DOG",
+  "no": "187"
+ },
+ "PERDIGUERO DE BURGOS": {
+  "en": "BURGOS POINTING DOG",
+  "no": "90"
+ },
+ "PERRO DE AGUA ESPAÑOL": {
+  "en": "SPANISH WATER DOG",
+  "no": "336"
+ },
+ "PERRO DOGO MALLORQUÍN": {
+  "en": "MAJORCA MASTIFF",
+  "no": "249"
+ },
+ "PERRO SIN PELO DEL PERÚ": {
+  "en": "PERUVIAN HAIRLESS DOG",
+  "no": "310"
+ },
+ "PETIT BASSET GRIFFON VENDEEN": {
+  "en": "PETIT BASSET GRIFFON VENDEEN",
+  "no": "67",
+  "wt": true
+ },
+ "PETIT BLEU DE GASCOGNE": {
+  "en": "SMALL BLUE GASCONY",
+  "no": "31"
+ },
+ "PETIT BRABANÇON": {
+  "en": "PETIT BRABANCON",
+  "no": "82"
+ },
+ "PETIT CHIEN LION": {
+  "en": "LITTLE LION DOG",
+  "no": "233"
+ },
+ "PHARAOH HOUND": {
+  "en": "PHARAOH HOUND",
+  "no": "248"
+ },
+ "PICCOLO LEVRIERO ITALIANO": {
+  "en": "ITALIAN SIGHTHOUND",
+  "no": "200"
+ },
+ "PODENCO CANARIO": {
+  "en": "CANARIAN WARREN HOUND",
+  "no": "329"
+ },
+ "PODENCO IBICENCO": {
+  "en": "IBIZAN PODENCO",
+  "no": "89"
+ },
+ "PODENGO PORTUGUÊS": {
+  "en": "PORTUGUESE WARREN HOUND PORTUGUESE PODENGO",
+  "no": "94"
+ },
+ "POITEVIN": {
+  "en": "POITEVIN",
+  "no": "24"
+ },
+ "POLSKI OWCZAREK NIZINNY": {
+  "en": "POLISH LOWLAND SHEEPDOG",
+  "no": "251"
+ },
+ "POLSKI OWCZAREK PODHALANSKI": {
+  "en": "POLISH TATRA SHEPHERD",
+  "no": "252"
+ },
+ "PORCELAINE": {
+  "en": "PORCELAINE",
+  "no": "30",
+  "wt": true
+ },
+ "POSAVSKI GONIC": {
+  "en": "POSAVATZ HOUND",
+  "no": "154"
+ },
+ "PRAZSKY KRYSARIK": {
+  "en": "PRAGUE RATTER",
+  "no": "363"
+ },
+ "PRESA CANARIO": {
+  "en": "PRESA CANARIO",
+  "no": "346"
+ },
+ "PUDELPOINTER": {
+  "en": "PUDELPOINTER",
+  "no": "216"
+ },
+ "PUG": {
+  "en": "PUG",
+  "no": "253"
+ },
+ "PULI": {
+  "en": "PULI",
+  "no": "55"
+ },
+ "PUMI": {
+  "en": "PUMI",
+  "no": "56"
+ },
+ "RAFEIRO DO ALENTEJO": {
+  "en": "RAFEIRO OF ALENTEJO",
+  "no": "96"
+ },
+ "RASTREADOR BRASILEIRO": {
+  "en": "BRAZILIAN TRACKER",
+  "no": "275"
+ },
+ "RATONERO BODEGUERO ANDALUZ": {
+  "en": "ANDALUSIAN TERRIER SHERRY TERRIER",
+  "no": "371"
+ },
+ "RHODESIAN RIDGEBACK": {
+  "en": "RHODESIAN RIDGEBACK",
+  "no": "146"
+ },
+ "RIESENSCHNAUZER": {
+  "en": "GIANT SCHNAUZER",
+  "no": "181",
+  "wt": true
+ },
+ "ROTTWEILER": {
+  "en": "ROTTWEILER",
+  "no": "147",
+  "wt": true
+ },
+ "RUSSKAYA PSOVAYA BORZAYA": {
+  "en": "BORZOI RUSSIAN HUNTING SIGHTHOUND",
+  "no": "193"
+ },
+ "RUSSKIY TCHIORNY TERRIER": {
+  "en": "RUSSIAN BLACK TERRIER",
+  "no": "327"
+ },
+ "RUSSKIY TOY": {
+  "en": "RUSSIAN TOY",
+  "no": "352"
+ },
+ "RUSSKO-EVROPEÏSKAÏA LAÏKA": {
+  "en": "RUSSIAN EUROPEAN LAIKA",
+  "no": "304"
+ },
+ "RÖVIDSZÖRÜ MAGYAR VIZSLA": {
+  "en": "HUNGARIAN SHORT HAIRED POINTER VIZSLA",
+  "no": "57",
+  "wt": true
+ },
+ "SAARLOOSWOLFHOND": {
+  "en": "SAARLOOS WOLFHOND",
+  "no": "311"
+ },
+ "SABUESO ESPAÑOL": {
+  "en": "SPANISH HOUND",
+  "no": "204"
+ },
+ "SABUESO FINO COLOMBIANO": {
+  "en": "COLOMBIAN FINO HOUND",
+  "no": "376"
+ },
+ "SALUKI": {
+  "en": "SALUKI",
+  "no": "269"
+ },
+ "SAMOIEDSKAÏA SABAKA": {
+  "en": "SAMOYED",
+  "no": "212"
+ },
+ "SCHILLERSTÖVARE": {
+  "en": "SCHILLERSTOVARE",
+  "no": "131"
+ },
+ "SCHIPPERKE": {
+  "en": "SCHIPPERKE",
+  "no": "83"
+ },
+ "SCHNAUZER": {
+  "en": "SCHNAUZER",
+  "no": "182"
+ },
+ "SCHWEIZER  NIEDERLAUFHUND": {
+  "en": "SMALL SWISS HOUND",
+  "no": "60"
+ },
+ "SCHWEIZER LAUFHUND - CHIEN COURANT SUISSE": {
+  "en": "SWISS HOUND",
+  "no": "59"
+ },
+ "SCOTTISH TERRIER": {
+  "en": "SCOTTISH TERRIER",
+  "no": "73"
+ },
+ "SEALYHAM TERRIER": {
+  "en": "SEALYHAM TERRIER",
+  "no": "74"
+ },
+ "SEGUGIO DELL'APPENNINO": {
+  "en": "APPENNINE HOUND ITALIAN HARE HUNTING DOG",
+  "no": "375"
+ },
+ "SEGUGIO ITALIANO A PELO FORTE": {
+  "en": "ITALIAN ROUGH HAIRED SEGUGIO",
+  "no": "198"
+ },
+ "SEGUGIO ITALIANO A PELO RASO": {
+  "en": "ITALIAN SHORT HAIRED SEGUGIO",
+  "no": "337"
+ },
+ "SEGUGIO MAREMMANO": {
+  "en": "SEGUGIO MAREMMANO",
+  "no": "361"
+ },
+ "SHAR PEI": {
+  "en": "SHAR PEI",
+  "no": "309"
+ },
+ "SHETLAND SHEEPDOG": {
+  "en": "SHETLAND SHEEPDOG",
+  "no": "88"
+ },
+ "SHIBA": {
+  "en": "SHIBA",
+  "no": "257"
+ },
+ "SHIH TZU": {
+  "en": "SHIH TZU",
+  "no": "208"
+ },
+ "SHIKOKU": {
+  "en": "SHIKOKU",
+  "no": "319"
+ },
+ "SIBERIAN HUSKY": {
+  "en": "SIBERIAN HUSKY",
+  "no": "270"
+ },
+ "SKYE TERRIER": {
+  "en": "SKYE TERRIER",
+  "no": "75"
+ },
+ "SLOUGHI": {
+  "en": "SLOUGHI",
+  "no": "188"
+ },
+ "SLOVENSKÝ CUVAC": {
+  "en": "SLOVAKIAN CHUVACH",
+  "no": "142"
+ },
+ "SLOVENSKÝ HRUBOSRSTÝ STAVAC (OHAR)": {
+  "en": "WIREHAIRED SLOVAKIAN POINTER",
+  "no": "320"
+ },
+ "SLOVENSKÝ KOPOV": {
+  "en": "SLOVAKIAN HOUND",
+  "no": "244"
+ },
+ "SMÅLANDSSTÖVARE": {
+  "en": "SMALANDSSTOVARE",
+  "no": "129"
+ },
+ "SPINONE ITALIANO": {
+  "en": "ITALIAN SPINONE",
+  "no": "165",
+  "wt": true
+ },
+ "SREDNEASIATSKAYA OVTCHARKA": {
+  "en": "CENTRAL ASIA SHEPHERD DOG",
+  "no": "335"
+ },
+ "SRPSKI GONIC": {
+  "en": "SERBIAN HOUND",
+  "no": "150"
+ },
+ "SRPSKI TROBOJNI GONIC": {
+  "en": "SERBIAN TRICOLOUR HOUND",
+  "no": "229"
+ },
+ "ST.BERNHARDSHUND - BERNHARDINER": {
+  "en": "ST BERNARD",
+  "no": "61"
+ },
+ "STABIJHOUN": {
+  "en": "STABIJHOUN",
+  "no": "222"
+ },
+ "STAFFORDSHIRE BULL TERRIER": {
+  "en": "STAFFORDSHIRE BULL TERRIER",
+  "no": "76"
+ },
+ "STEIRISCHE RAUHHAARBRACKE": {
+  "en": "COARSE HAIRED STYRIAN HOUND",
+  "no": "62"
+ },
+ "SUOMENAJOKOIRA": {
+  "en": "FINNISH HOUND",
+  "no": "51"
+ },
+ "SUOMENLAPINKOIRA": {
+  "en": "FINNISH LAPPONIAN DOG",
+  "no": "189"
+ },
+ "SUOMENPYSTYKORVA": {
+  "en": "FINNISH SPITZ",
+  "no": "49"
+ },
+ "SUSSEX SPANIEL": {
+  "en": "SUSSEX SPANIEL",
+  "no": "127",
+  "wt": true
+ },
+ "SVENSK LAPPHUND": {
+  "en": "SWEDISH LAPPHUND",
+  "no": "135"
+ },
+ "TAIWAN DOG": {
+  "en": "TAIWAN DOG",
+  "no": "348"
+ },
+ "TATRANSKÝ DURIČ": {
+  "en": "TATRA HOUND",
+  "no": "377"
+ },
+ "TERRIER BRASILEIRO": {
+  "en": "BRAZILIAN TERRIER",
+  "no": "341"
+ },
+ "THAI BANGKAEW DOG": {
+  "en": "THAI BANGKAEW DOG",
+  "no": "358"
+ },
+ "THAI RIDGEBACK DOG": {
+  "en": "THAI RIDGEBACK DOG",
+  "no": "338"
+ },
+ "TIBETAN SPANIEL": {
+  "en": "TIBETAN SPANIEL",
+  "no": "231"
+ },
+ "TIBETAN TERRIER": {
+  "en": "TIBETAN TERRIER",
+  "no": "209"
+ },
+ "TIROLER BRACKE": {
+  "en": "TYROLEAN HOUND",
+  "no": "68"
+ },
+ "TORNJAK": {
+  "en": "BOSNIAN AND HERZEGOVINIAN CROATIAN SHEPHERD DOG",
+  "no": "355"
+ },
+ "TOSA": {
+  "en": "TOSA",
+  "no": "260"
+ },
+ "VOLPINO ITALIANO": {
+  "en": "ITALIAN VOLPINO",
+  "no": "195"
+ },
+ "VOSTOTCHNO-SIBIRSKAÏA LAÏKA": {
+  "en": "EAST SIBERIAN LAIKA",
+  "no": "305"
+ },
+ "VÄSTGÖTASPETS": {
+  "en": "SWEDISH VALLHUND",
+  "no": "14"
+ },
+ "WEIMARANER": {
+  "en": "WEIMARANER",
+  "no": "99",
+  "wt": true
+ },
+ "WELSH CORGI (CARDIGAN)": {
+  "en": "WELSH CORGI CARDIGAN",
+  "no": "38"
+ },
+ "WELSH CORGI (PEMBROKE)": {
+  "en": "WELSH CORGI PEMBROKE",
+  "no": "39"
+ },
+ "WELSH SPRINGER SPANIEL": {
+  "en": "WELSH SPRINGER SPANIEL",
+  "no": "126",
+  "wt": true
+ },
+ "WELSH TERRIER": {
+  "en": "WELSH TERRIER",
+  "no": "78"
+ },
+ "WEST HIGHLAND WHITE TERRIER": {
+  "en": "WEST HIGHLAND WHITE TERRIER",
+  "no": "85"
+ },
+ "WESTFÄLISCHE DACHSBRACKE": {
+  "en": "WESTPHALIAN DACHSBRACKE",
+  "no": "100"
+ },
+ "WETTERHOUN": {
+  "en": "WETTERHOUN",
+  "no": "221"
+ },
+ "WHIPPET": {
+  "en": "WHIPPET",
+  "no": "162"
+ },
+ "XOLOITZCUINTLE": {
+  "en": "XOLOITZCUINTLE",
+  "no": "234"
+ },
+ "YAKUTSKAYA LAIKA": {
+  "en": "YAKUTIAN LAIKA",
+  "no": "365"
+ },
+ "YORKSHIRE TERRIER": {
+  "en": "YORKSHIRE TERRIER",
+  "no": "86"
+ },
+ "YUZHNORUSSKAYA OVCHARKA": {
+  "en": "SOUTH RUSSIAN SHEPHERD DOG",
+  "no": "326"
+ },
+ "ZAPADNO-SIBIRSKAÏA LAÏKA": {
+  "en": "WEST SIBERIAN LAIKA",
+  "no": "306"
+ },
+ "ZWERGPINSCHER": {
+  "en": "MINIATURE PINSCHER",
+  "no": "185"
+ },
+ "ZWERGSCHNAUZER": {
+  "en": "MINIATURE SCHNAUZER",
+  "no": "183"
+ },
+ "ÍSLENSKUR FJÁRHUNDUR": {
+  "en": "ICELANDIC SHEEPDOG",
+  "no": "289"
+ },
+ "ÖSTERREICHISCHER PINSCHER": {
+  "en": "AUSTRIAN PINSCHER",
+  "no": "64"
+ }
 }
