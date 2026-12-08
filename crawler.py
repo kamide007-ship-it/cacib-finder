@@ -22,6 +22,19 @@ import sqlite3
 import sys
 import time
 
+# 制限時間を超えたら途中で切り上げるための印
+_deadline = None
+
+
+class TimeUp(Exception):
+    """決めた時間を使い切った"""
+    pass
+
+
+def check_time():
+    if _deadline is not None and time.time() > _deadline:
+        raise TimeUp()
+
 from fci_client import FciSession, FciError
 
 DB_PATH = "cacib.db"
@@ -89,7 +102,10 @@ def save_rows(con, rows, country, city, period, grp, year):
     return saved
 
 
-def crawl(years=None, countries=None, groups=None, pause=1.2, db_path=DB_PATH):
+def crawl(years=None, countries=None, groups=None, pause=1.2, db_path=DB_PATH,
+          max_minutes=None):
+    global _deadline
+    _deadline = (time.time() + max_minutes * 60) if max_minutes else None
     con = db_open(db_path)
     total = 0
 
@@ -102,7 +118,8 @@ def crawl(years=None, countries=None, groups=None, pause=1.2, db_path=DB_PATH):
 
     print("対象の年:", ", ".join(target_years))
 
-    for year in target_years:
+    try:
+      for year in target_years:
         s = FciSession().open()
         s.select_year(year)
         year_countries = [t for t, _ in s.countries()]
@@ -134,6 +151,14 @@ def crawl(years=None, countries=None, groups=None, pause=1.2, db_path=DB_PATH):
                     continue
 
                 for period in periods:
+                    # 括弧付きは未承認または開催前。結果は 0 件なので開かない
+                    if period.strip().startswith("("):
+                        continue
+                    # この会期のグループが全て走査済みなら、接続せずに飛ばす
+                    want = [str(g) for g in groups] if groups else [str(i) for i in range(1, 11)]
+                    keys = ["|".join([year, country, city, period, g]) for g in want]
+                    if all(already_done(con, k) for k in keys):
+                        continue
                     try:
                         s = FciSession().open()
                         s.select_year(year)
@@ -164,7 +189,10 @@ def crawl(years=None, countries=None, groups=None, pause=1.2, db_path=DB_PATH):
                         total += n
                         mark_done(con, key, n)
                         print("      %s %s G%s → %d 件" % (city, period, grp, n))
+                        check_time()
                         time.sleep(pause)
+    except TimeUp:
+        print("\n制限時間に達したので、ここまでで保存しました。次回は続きから進みます。")
 
     print("\n合計 %d 件を保存しました（%s）" % (total, db_path))
     return total
@@ -178,9 +206,11 @@ def main():
     p.add_argument("--pause", type=float, default=1.2,
                    help="1回ごとの待ち時間（秒）。相手のサーバーに負担をかけないため")
     p.add_argument("--db", default=DB_PATH)
+    p.add_argument("--max-minutes", type=float, default=None,
+                   help="この分数で切り上げる。途中までの分は保存される")
     a = p.parse_args()
     crawl(years=a.years, countries=a.countries, groups=a.groups,
-          pause=a.pause, db_path=a.db)
+          pause=a.pause, db_path=a.db, max_minutes=a.max_minutes)
 
 
 if __name__ == "__main__":

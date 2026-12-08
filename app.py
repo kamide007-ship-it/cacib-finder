@@ -14,9 +14,11 @@ FCI の証明書 PDF は、ブラウザから直接は取れません。
 サーバーが代わりに取りに行き、利用者へ渡します。
 """
 
+import gzip
 import io
 import json
 import os
+import shutil
 import re
 import sqlite3
 import time
@@ -26,6 +28,24 @@ from flask import Flask, jsonify, render_template, request, send_file, abort
 from fci_client import fetch_certificate, FciError
 
 DB_PATH = os.environ.get("CACIB_DB", "cacib.db")
+
+# データは圧縮して GitHub に置いています（無料プランはディスクを持てないため）。
+# 起動時に一度だけ展開します。
+def _unpack_db():
+    gz = DB_PATH + ".gz"
+    if os.path.exists(DB_PATH):
+        return
+    if not os.path.exists(gz):
+        return
+    try:
+        with gzip.open(gz, "rb") as src, open(DB_PATH, "wb") as dst:
+            shutil.copyfileobj(src, dst)
+        print("cacib.db.gz を展開しました")
+    except Exception as e:
+        print("展開に失敗:", e)
+
+
+_unpack_db()
 
 # FCI の結果一覧は犬種名を原語（CANICHE など）で返します。
 # 英語名（POODLE）に直すための対訳表を読み込みます。

@@ -1,0 +1,66 @@
+name: CACIB データ収集
+
+# 6時間おきに自動で動きます。手動でも実行できます。
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 部品を入れる
+        run: pip install -r requirements.txt
+
+      - name: 圧縮データを展開する
+        run: |
+          if [ -f cacib.db.gz ]; then gunzip -kf cacib.db.gz; fi
+          ls -l cacib.db* || true
+
+      - name: 収集する（5時間で切り上げ）
+        env:
+          YEARS: "2026 2025 2024"
+          COUNTRIES: >-
+            JAPAN ITALY GERMANY FRANCE SPAIN NETHERLANDS BELGIUM AUSTRIA
+            SWITZERLAND CZECH REPUBLIC POLAND HUNGARY SWEDEN FINLAND NORWAY
+            DENMARK CROATIA SLOVENIA PORTUGAL IRELAND
+            KOREA THAILAND CHINA SINGAPORE PHILIPPINES
+        run: |
+          python crawler.py --years $YEARS --countries $COUNTRIES \
+            --pause 0.8 --max-minutes 300
+
+      - name: 圧縮して保存する
+        run: |
+          gzip -9 -c cacib.db > cacib.db.gz
+          ls -lh cacib.db.gz
+          python - <<'PY'
+          import sqlite3
+          con = sqlite3.connect("cacib.db")
+          print("件数", con.execute("select count(*) from cacib").fetchone()[0])
+          print("犬",   con.execute("select count(distinct name_uc) from cacib").fetchone()[0])
+          print("国",   con.execute("select count(distinct country) from cacib").fetchone()[0])
+          PY
+
+      - name: 変更を取り込む
+        run: |
+          git config user.name  "cacib-crawler"
+          git config user.email "noreply@anthropic.com"
+          git add cacib.db.gz
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "data: CACIB 記録を更新 ($(date -u +%Y-%m-%d))"
+            git pull --rebase origin main || true
+            git push origin main
+          fi
