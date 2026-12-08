@@ -15,6 +15,7 @@ FciSession クラスが、この持ち回りを自動でやります。
 """
 
 import re
+import time
 import requests
 from bs4 import BeautifulSoup
 
@@ -61,7 +62,16 @@ class FciSession:
         pdf  = s.certificate_pdf(rows[0]["postback"])
     """
 
-    def __init__(self, timeout=40):
+    # 一時的な通信の失敗。やり直せば通ることが多い。
+    RETRY_ON = (
+        requests.exceptions.ConnectionError,
+        requests.exceptions.Timeout,
+        requests.exceptions.ChunkedEncodingError,
+    )
+
+    def __init__(self, timeout=40, retries=4, backoff=5):
+        self.retries = retries
+        self.backoff = backoff
         self.http = requests.Session()
         self.http.headers.update({
             "User-Agent": USER_AGENT,
@@ -70,6 +80,31 @@ class FciSession:
         self.timeout = timeout
         self.soup = None          # 今表示されているページ
         self.last_html = ""
+
+    def _send(self, method, **kw):
+        """FCI へ 1 回送る。つながらないときは間を置いてやり直す。
+
+        相手が落ちている・混んでいる（接続切れ、タイムアウト、5xx）場合だけ
+        やり直す。404 や 400 はやり直しても同じなので、そのまま投げる。
+        """
+        last = None
+        for attempt in range(self.retries):
+            try:
+                res = self.http.request(method, BASE_URL, timeout=self.timeout, **kw)
+            except self.RETRY_ON as e:
+                last = e
+            else:
+                if res.status_code < 500:
+                    res.raise_for_status()
+                    return res
+                last = requests.exceptions.HTTPError("HTTP %d" % res.status_code)
+            if attempt < self.retries - 1:
+                wait = self.backoff * (2 ** attempt)
+                print("    通信に失敗 (%d/%d) %s … %d秒待ってやり直します"
+                      % (attempt + 1, self.retries, type(last).__name__, wait),
+                      flush=True)
+                time.sleep(wait)
+        raise last
 
     # ------------------------------------------------------------------
     # 内部処理
@@ -116,11 +151,7 @@ class FciSession:
         if overrides:
             payload.update(overrides)
 
-        res = self.http.post(
-            BASE_URL, data=payload, timeout=self.timeout,
-            headers={"Referer": BASE_URL},
-        )
-        res.raise_for_status()
+        res = self._send("POST", data=payload, headers={"Referer": BASE_URL})
 
         ctype = res.headers.get("Content-Type", "")
         if expect_pdf:
@@ -160,8 +191,7 @@ class FciSession:
     # ------------------------------------------------------------------
 
     def open(self):
-        res = self.http.get(BASE_URL, timeout=self.timeout)
-        res.raise_for_status()
+        res = self._send("GET")
         self.last_html = res.text
         self.soup = BeautifulSoup(res.text, "html.parser")
         return self

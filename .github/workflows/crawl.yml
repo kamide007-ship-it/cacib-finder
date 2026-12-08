@@ -41,6 +41,7 @@ jobs:
             --pause 0.8 --max-minutes 300
 
       - name: 圧縮して保存する
+        if: always()          # 収集が途中で落ちても、そこまでの分は残す
         run: |
           gzip -9 -c cacib.db > cacib.db.gz
           ls -lh cacib.db.gz
@@ -53,6 +54,7 @@ jobs:
           PY
 
       - name: 変更を取り込む
+        if: always()
         run: |
           git config user.name  "cacib-crawler"
           git config user.email "noreply@anthropic.com"

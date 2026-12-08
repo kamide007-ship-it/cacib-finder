@@ -132,9 +132,15 @@ const T = {
     f3:"記録と証明書はFCI（Fédération Cynologique Internationale）の公開データです。このページはFCIの公式サービスではありません。所属団体によっては例外規定があるため、申請前に各国団体へご確認ください。",
     results:"検索結果", found:"件のCACIB記録が見つかりました。", none:"一致する記録がありません。",
     check:"C.I.B. 要件の照合", met:"要件を満たしています", needJudge:"審査員名の入力待ち", notMet:"まだ要件に届いていません",
-    count:"CACIB 枚数", countries:"取得した国の数", judges:"審査員の人数", dna:"DNA 登録", span:"初回〜最終",
-    need4:"必要 4枚", need3c:"必要 3か国", need4j:"必要 4名・手入力", needDna:"必要・JKCへ申請", refOnly:"参考・要件外",
-    r1:"CACIB 4枚", r2:"3か国以上", r3:"4枚すべて異なる審査員（4名）", r4:"DNA 登録（JKCへ別途申請）",
+    count:"CACIB 枚数", countries:"取得した国の数", judges:"審査員の人数", dna:"DNA 登録", wtest:"ワーキング・テスト", span:"初回〜最終",
+    needN:"必要 {n}枚", needC:"必要 {n}か国", needJ:"必要 {n}名・手入力", needDna:"必要・JKCへ申請", needWt:"必要・手入力", refOnly:"参考・要件外",
+    r1:"CACIB {n}枚", r2:"{n}か国以上", r3:"{n}枚すべて異なる審査員（{n}名）", r4:"DNA 登録（JKCへ別途申請）",
+    r5:"ワーキング・テスト合格",
+    wtLabel:"ワーキング・テスト合格済み",
+    wtNote:"犬種グループに応じた FCI ワーキング・テストの合格が必要です。合格の登録は所属団体へ申請してください。",
+    pathWt:"この犬種は FCI ワーキング・トライアルの対象です。CACIB 2枚・2か国・2名の審査員に、ワーキング・テスト合格と DNA 登録が加わります。",
+    pathStd:"この犬種はワーキング・トライアルの対象外です。CACIB 4枚・3か国・4名の審査員と DNA 登録が条件です。",
+    pathUnk:"犬種を判定できませんでした。対象外犬種の条件（4枚・3か国・4名）で表示しています。対象犬種の場合は条件が異なります。",
     dnaLabel:"DNA 登録済み", dnaNote:"DNA 登録は JKC 繁殖技術管理課への直接申請です。別途登録料がかかります。登録済みであれば再申請は不要です。",
     now:"現在：", list:"CACIB 一覧",
     thDate:"授与日", thName:"犬名", thBreed:"犬種", thSex:"性別", thCountry:"国", thCity:"都市",
@@ -155,9 +161,15 @@ const T = {
     f3:"Records and certificates are public data from the FCI (Fédération Cynologique Internationale). This page is not an official FCI service. Some national organisations have exceptions, so confirm with yours before applying.",
     results:"Results", found:" CACIB records found.", none:"No matching records.",
     check:"C.I.B. requirement check", met:"Requirements met", needJudge:"Waiting for judge names", notMet:"Requirements not met yet",
-    count:"CACIBs", countries:"Countries", judges:"Judges", dna:"DNA registration", span:"First to last",
-    need4:"4 required", need3c:"3 required", need4j:"4 required, manual", needDna:"Required, apply to JKC", refOnly:"Reference only",
-    r1:"4 CACIBs", r2:"3 or more countries", r3:"4 different judges, one per CACIB", r4:"DNA registration (separate JKC application)",
+    count:"CACIBs", countries:"Countries", judges:"Judges", dna:"DNA registration", wtest:"Working test", span:"First to last",
+    needN:"{n} required", needC:"{n} required", needJ:"{n} required, manual", needDna:"Required, apply to JKC", needWt:"Required, manual", refOnly:"Reference only",
+    r1:"{n} CACIBs", r2:"{n} or more countries", r3:"{n} different judges, one per CACIB", r4:"DNA registration (separate JKC application)",
+    r5:"Working test passed",
+    wtLabel:"Working test passed",
+    wtNote:"A pass in the FCI working test for the breed group is required. Register the pass with your national canine organisation.",
+    pathWt:"This breed is subject to an FCI working trial: 2 CACIBs, 2 countries, 2 judges, plus a working test pass and DNA registration.",
+    pathStd:"This breed is not subject to a working trial: 4 CACIBs, 3 countries, 4 judges, plus DNA registration.",
+    pathUnk:"The breed could not be identified. The non-working-trial requirements (4 / 3 / 4) are shown. A working-trial breed has different requirements.",
     dnaLabel:"DNA registered", dnaNote:"DNA registration is applied for directly to the JKC breeding department. A separate fee applies. No re-application is needed once registered.",
     now:"Now: ", list:"CACIB list",
     thDate:"Date", thName:"Dog", thBreed:"Breed", thSex:"Sex", thCountry:"Country", thCity:"City",
@@ -212,6 +224,11 @@ function spanInfo(first,last){
   const days = Math.round((last-first)/86400000);
   return {ok:last>=th, text:days+t("days")};
 }
+
+const LS_WT = "cacib_wtest_v1";
+let wtDone = {};
+try{ wtDone = JSON.parse(localStorage.getItem(LS_WT) || "{}"); }catch(e){ wtDone = {}; }
+function saveWt(){ try{ localStorage.setItem(LS_WT, JSON.stringify(wtDone)); }catch(e){} }
 
 const LS_DNA = "cacib_dna_v1";
 let dnaDone = {};
@@ -300,14 +317,24 @@ function renderRows(term, rows, message){
   const dnaKey = term.trim().toUpperCase();
   const dnaOk  = !!dnaDone[dnaKey];
 
+  // 犬種によって C.I.B. の条件が変わる。
+  // ワーキング・トライアル対象犬種は 2枚・2か国・2名＋テスト合格、対象外は 4枚・3か国・4名。
+  const wt    = rows.some(r => r.wt);
+  const known = rows.some(r => r.breed_known);
+  const REQ   = wt ? {n:2, c:2, j:2} : {n:4, c:3, j:4};
+  const num   = (k, v) => t(k).split("{n}").join(v);
+  const wtOk  = !!wtDone[dnaKey];
+
   const need = [
-    {ok: rows.length>=4,       label:t("r1"), now: rows.length},
-    {ok: countries.length>=3,  label:t("r2"), now: countries.length + (countries.length?"（"+countries.join("・")+"）":"")},
-    {ok: judgeNames.length>=4, label:t("r3"), now: judgeNames.length, manual:true},
-    {ok: dnaOk,                label:t("r4"), now: dnaOk ? "○" : "—", manual:true}
+    {ok: rows.length>=REQ.n,       label:num("r1",REQ.n), now: rows.length},
+    {ok: countries.length>=REQ.c,  label:num("r2",REQ.c), now: countries.length + (countries.length?"（"+countries.join("・")+"）":"")},
+    {ok: judgeNames.length>=REQ.j, label:num("r3",REQ.j), now: judgeNames.length, manual:true}
   ];
+  if(wt) need.push({ok: wtOk, label:t("r5"), now: wtOk ? "○" : "—", manual:true});
+  need.push({ok: dnaOk, label:t("r4"), now: dnaOk ? "○" : "—", manual:true});
+
   const allOk = need.every(n => n.ok);
-  const onlyJudge = !allOk && need.filter(n => !n.ok).length === 1 && judgeNames.length < 4;
+  const onlyJudge = !allOk && need.filter(n => !n.ok).length === 1 && judgeNames.length < REQ.j;
 
   let h = '<h2>'+esc(t("results"))+'</h2>';
   h += '<p>'+esc(term)+' — '+rows.length+esc(t("found"))+'</p>';
@@ -316,10 +343,13 @@ function renderRows(term, rows, message){
   h += allOk ? '<span class="badge b-ok">'+esc(t("met"))+'</span>'
       : onlyJudge ? '<span class="badge b-warn">'+esc(t("needJudge"))+'</span>'
       : '<span class="badge b-bad">'+esc(t("notMet"))+'</span>';
-  h += '</p><div class="grid">';
-  h += '<div class="stat"><div class="lbl">'+esc(t("count"))+'</div><div class="val">'+rows.length+'</div><div class="req">'+esc(t("need4"))+'</div></div>';
-  h += '<div class="stat"><div class="lbl">'+esc(t("countries"))+'</div><div class="val">'+countries.length+'</div><div class="req">'+esc(t("need3c"))+'</div></div>';
-  h += '<div class="stat"><div class="lbl">'+esc(t("judges"))+'</div><div class="val">'+judgeNames.length+'</div><div class="req">'+esc(t("need4j"))+'</div></div>';
+  h += '</p>';
+  h += '<p class="hint" style="margin:0 0 12px">'+esc(known ? (wt ? t("pathWt") : t("pathStd")) : t("pathUnk"))+'</p>';
+  h += '<div class="grid">';
+  h += '<div class="stat"><div class="lbl">'+esc(t("count"))+'</div><div class="val">'+rows.length+'</div><div class="req">'+esc(num("needN",REQ.n))+'</div></div>';
+  h += '<div class="stat"><div class="lbl">'+esc(t("countries"))+'</div><div class="val">'+countries.length+'</div><div class="req">'+esc(num("needC",REQ.c))+'</div></div>';
+  h += '<div class="stat"><div class="lbl">'+esc(t("judges"))+'</div><div class="val">'+judgeNames.length+'</div><div class="req">'+esc(num("needJ",REQ.j))+'</div></div>';
+  if(wt) h += '<div class="stat"><div class="lbl">'+esc(t("wtest"))+'</div><div class="val">'+(wtOk?"○":"—")+'</div><div class="req">'+esc(t("needWt"))+'</div></div>';
   h += '<div class="stat"><div class="lbl">'+esc(t("dna"))+'</div><div class="val">'+(dnaOk?"○":"—")+'</div><div class="req">'+esc(t("needDna"))+'</div></div>';
   h += '<div class="stat"><div class="lbl">'+esc(t("span"))+'</div><div class="val" style="font-size:22px">'+esc(sp.text)+'</div><div class="req">'+esc(t("refOnly"))+'</div></div>';
   h += '</div><ul class="checklist">';
@@ -329,6 +359,10 @@ function renderRows(term, rows, message){
     h += '<li><span class="mark '+cls+'">'+mk+'</span><span><strong>'+esc(n.label)+'</strong>　'+esc(t("now"))+esc(n.now)+'</span></li>';
   }
   h += '</ul>';
+  if(wt){
+    h += '<label class="dnabox noprint"><input type="checkbox" id="wtChk"'+(wtOk?" checked":"")+'> <span>'+esc(t("wtLabel"))+'</span></label>';
+    h += '<p class="hint" style="margin:6px 0 0">'+esc(t("wtNote"))+'</p>';
+  }
   h += '<label class="dnabox noprint"><input type="checkbox" id="dnaChk"'+(dnaOk?" checked":"")+'> <span>'+esc(t("dnaLabel"))+'</span></label>';
   h += '<p class="hint" style="margin:6px 0 0">'+esc(t("dnaNote"))+'</p>';
   h += '</div>';
@@ -357,6 +391,12 @@ function renderRows(term, rows, message){
        '<span id="shareMsg" class="hint"></span></div>';
 
   area.innerHTML = h;
+
+  const wtChk = area.querySelector("#wtChk");
+  if(wtChk) wtChk.addEventListener("change", () => {
+    if(wtChk.checked) wtDone[dnaKey] = true; else delete wtDone[dnaKey];
+    saveWt(); renderRows(term, rows);
+  });
 
   const dnaChk = area.querySelector("#dnaChk");
   if(dnaChk) dnaChk.addEventListener("change", () => {

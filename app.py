@@ -57,12 +57,18 @@ except Exception:
     BREEDS = {}
 
 
-def breed_en(name):
-    """原語の犬種名を英語名に直す。表に無ければそのまま返す。"""
+def breed_info(name):
+    """原語の犬種名から (英語名, ワーキング・トライアル対象か, 表に在るか) を返す。
+
+    wt は JKC「FCI ワーキング・トライアル対象犬種」リストに基づく。
+    対象犬種は C.I.B. の条件が CACIB 2枚・2か国・2名＋テスト合格になる。
+    """
     if not name:
-        return name
+        return name, False, False
     hit = BREEDS.get(name.strip().upper())
-    return hit["en"] if hit else name
+    if not hit:
+        return name, False, False
+    return hit["en"], bool(hit.get("wt")), True
 
 app = Flask(__name__)
 
@@ -132,7 +138,10 @@ def api_search():
         for r in cur.fetchall():
             d = dict(r)
             d["breed_src"] = d.get("breed")      # FCI が返した原語名
-            d["breed"] = breed_en(d.get("breed"))  # 画面に出す英語名
+            en, wt, known = breed_info(d.get("breed"))
+            d["breed"] = en                        # 画面に出す英語名
+            d["wt"] = wt                           # ワーキング・トライアル対象か
+            d["breed_known"] = known               # 犬種表に在るか
             rows.append(d)
 
     return jsonify({"rows": rows, "message": ""})
