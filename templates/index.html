@@ -77,6 +77,8 @@
   footer{margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); line-height:1.8;}
   @media print{ .noprint{display:none !important;} body{font-size:12px;} .wrap{padding:0;} }
   @media (max-width:560px){ h1{font-size:22px;} .stat .val{font-size:25px;} body{font-size:16px;} }
+.dnabox{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:15px;cursor:pointer}
+.dnabox input{width:18px;height:18px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -109,7 +111,7 @@
 <section class="note noprint" id="dataInfo"></section>
 
 <footer>
-  <p data-t="f1">C.I.B. の要件は FCI「Regulations for the FCI International Championship」第 I.1 項によります。ワーキングテスト対象外の犬種は、CACIB 4枚・3か国・3名の審査員・初回と最終の間に1年1日以上です。</p>
+  <p data-t="f1">C.I.B. の要件は、JKC チャンピオン規程（FCI 執行委員会の改正に伴う第274回理事会決議）によります。ワーキング・トライアル対象外の犬種は、異なる3か国の異なる4名の審査員が交付した CACIB 4枚と、DNA 登録です。取得期間の制限（1年と1日）はありません。ワーキング・トライアル対象犬種は CACIB 2枚・2か国・2名＋ワーキング・テスト合格＋DNA 登録です。</p>
   <p data-t="f2">審査員名はFCIの結果一覧に含まれません。証明書を見て手で入力してください。入力した内容はお使いの端末にだけ残ります。</p>
   <p data-t="f3">記録と証明書はFCI（Fédération Cynologique Internationale）の公開データです。このページはFCIの公式サービスではありません。所属団体によっては例外規定があるため、申請前に各国団体へご確認ください。</p>
 </footer>
@@ -125,14 +127,15 @@ const T = {
     title:"犬名でCACIBを探す",
     lead:"血統書名を入れると、FCI公認国際ショーで得たCACIBの記録を一覧にします。証明書のPDFはボタンひとつで取得できます。C.I.B.（国際ビューティーチャンピオン）の要件を満たしているかも照合します。",
     search:"検索", hint:"部分一致で探します。犬舎号だけでも検索できます。",
-    f1:"C.I.B. の要件は FCI「Regulations for the FCI International Championship」第 I.1 項によります。ワーキングテスト対象外の犬種は、CACIB 4枚・3か国・3名の審査員・初回と最終の間に1年1日以上です。",
+    f1:"C.I.B. の要件は、JKC チャンピオン規程（FCI 執行委員会の改正に伴う第274回理事会決議）によります。ワーキング・トライアル対象外の犬種は、異なる3か国の異なる4名の審査員が交付した CACIB 4枚と、DNA 登録です。取得期間の制限（1年と1日）はありません。ワーキング・トライアル対象犬種は CACIB 2枚・2か国・2名＋ワーキング・テスト合格＋DNA 登録です。",
     f2:"審査員名はFCIの結果一覧に含まれません。証明書を見て手で入力してください。入力した内容はお使いの端末にだけ残ります。",
     f3:"記録と証明書はFCI（Fédération Cynologique Internationale）の公開データです。このページはFCIの公式サービスではありません。所属団体によっては例外規定があるため、申請前に各国団体へご確認ください。",
     results:"検索結果", found:"件のCACIB記録が見つかりました。", none:"一致する記録がありません。",
     check:"C.I.B. 要件の照合", met:"要件を満たしています", needJudge:"審査員名の入力待ち", notMet:"まだ要件に届いていません",
-    count:"CACIB 枚数", countries:"取得した国の数", judges:"審査員の人数", span:"初回〜最終",
-    need4:"必要 4枚", need3c:"必要 3か国", need3j:"必要 3名・手入力", need1y:"必要 1年1日以上",
-    r1:"CACIB 4枚", r2:"3か国以上", r3:"審査員3名以上", r4:"初回〜最終が1年1日以上",
+    count:"CACIB 枚数", countries:"取得した国の数", judges:"審査員の人数", dna:"DNA 登録", span:"初回〜最終",
+    need4:"必要 4枚", need3c:"必要 3か国", need4j:"必要 4名・手入力", needDna:"必要・JKCへ申請", refOnly:"参考・要件外",
+    r1:"CACIB 4枚", r2:"3か国以上", r3:"4枚すべて異なる審査員（4名）", r4:"DNA 登録（JKCへ別途申請）",
+    dnaLabel:"DNA 登録済み", dnaNote:"DNA 登録は JKC 繁殖技術管理課への直接申請です。別途登録料がかかります。登録済みであれば再申請は不要です。",
     now:"現在：", list:"CACIB 一覧",
     thDate:"授与日", thName:"犬名", thBreed:"犬種", thSex:"性別", thCountry:"国", thCity:"都市",
     thJudge:"審査員（手入力）", thCert:"証明書",
@@ -147,14 +150,15 @@ const T = {
     title:"Find CACIBs by dog name",
     lead:"Type a registered name to list the CACIBs won at FCI international shows. Download the official certificate with one click. The page also checks the requirements for the C.I.B. title.",
     search:"Search", hint:"Partial matches work. You can search by kennel name alone.",
-    f1:"C.I.B. requirements follow the FCI Regulations for the FCI International Championship, section I.1. For breeds not subject to a working test: 4 CACIBs, in 3 different countries, under 3 different judges, with at least one year and one day between the first and the last.",
+    f1:"C.I.B. requirements follow the JKC championship regulations, revised after the FCI General Committee decision. For breeds not subject to a working test: 4 CACIBs awarded by 4 different judges in 3 different countries, plus DNA registration. There is no minimum period between the first and the last CACIB. Breeds subject to a working trial need 2 CACIBs, 2 countries, 2 judges, a working test pass and DNA registration.",
     f2:"Judge names are not included in the FCI result lists. Enter them by hand from the certificates. What you type stays on your own device.",
     f3:"Records and certificates are public data from the FCI (Fédération Cynologique Internationale). This page is not an official FCI service. Some national organisations have exceptions, so confirm with yours before applying.",
     results:"Results", found:" CACIB records found.", none:"No matching records.",
     check:"C.I.B. requirement check", met:"Requirements met", needJudge:"Waiting for judge names", notMet:"Requirements not met yet",
-    count:"CACIBs", countries:"Countries", judges:"Judges", span:"First to last",
-    need4:"4 required", need3c:"3 required", need3j:"3 required, manual", need1y:"1 year + 1 day",
-    r1:"4 CACIBs", r2:"3 or more countries", r3:"3 or more judges", r4:"1 year and 1 day between first and last",
+    count:"CACIBs", countries:"Countries", judges:"Judges", dna:"DNA registration", span:"First to last",
+    need4:"4 required", need3c:"3 required", need4j:"4 required, manual", needDna:"Required, apply to JKC", refOnly:"Reference only",
+    r1:"4 CACIBs", r2:"3 or more countries", r3:"4 different judges, one per CACIB", r4:"DNA registration (separate JKC application)",
+    dnaLabel:"DNA registered", dnaNote:"DNA registration is applied for directly to the JKC breeding department. A separate fee applies. No re-application is needed once registered.",
     now:"Now: ", list:"CACIB list",
     thDate:"Date", thName:"Dog", thBreed:"Breed", thSex:"Sex", thCountry:"Country", thCity:"City",
     thJudge:"Judge (manual)", thCert:"Certificate",
@@ -208,6 +212,11 @@ function spanInfo(first,last){
   const days = Math.round((last-first)/86400000);
   return {ok:last>=th, text:days+t("days")};
 }
+
+const LS_DNA = "cacib_dna_v1";
+let dnaDone = {};
+try{ dnaDone = JSON.parse(localStorage.getItem(LS_DNA) || "{}"); }catch(e){ dnaDone = {}; }
+function saveDna(){ try{ localStorage.setItem(LS_DNA, JSON.stringify(dnaDone)); }catch(e){} }
 
 const LS_JUDGE = "cacib_judges_v2";
 let judges = {};
@@ -288,14 +297,17 @@ function renderRows(term, rows, message){
   const dates = rows.map(r => parseDate(r.show_date)).filter(Boolean).sort((a,b)=>a-b);
   const sp = spanInfo(dates[0], dates[dates.length-1]);
 
+  const dnaKey = term.trim().toUpperCase();
+  const dnaOk  = !!dnaDone[dnaKey];
+
   const need = [
     {ok: rows.length>=4,       label:t("r1"), now: rows.length},
     {ok: countries.length>=3,  label:t("r2"), now: countries.length + (countries.length?"（"+countries.join("・")+"）":"")},
-    {ok: judgeNames.length>=3, label:t("r3"), now: judgeNames.length, manual:true},
-    {ok: sp.ok,                label:t("r4"), now: sp.text}
+    {ok: judgeNames.length>=4, label:t("r3"), now: judgeNames.length, manual:true},
+    {ok: dnaOk,                label:t("r4"), now: dnaOk ? "○" : "—", manual:true}
   ];
   const allOk = need.every(n => n.ok);
-  const onlyJudge = !allOk && need.filter(n => !n.ok).length === 1 && judgeNames.length < 3;
+  const onlyJudge = !allOk && need.filter(n => !n.ok).length === 1 && judgeNames.length < 4;
 
   let h = '<h2>'+esc(t("results"))+'</h2>';
   h += '<p>'+esc(term)+' — '+rows.length+esc(t("found"))+'</p>';
@@ -307,15 +319,19 @@ function renderRows(term, rows, message){
   h += '</p><div class="grid">';
   h += '<div class="stat"><div class="lbl">'+esc(t("count"))+'</div><div class="val">'+rows.length+'</div><div class="req">'+esc(t("need4"))+'</div></div>';
   h += '<div class="stat"><div class="lbl">'+esc(t("countries"))+'</div><div class="val">'+countries.length+'</div><div class="req">'+esc(t("need3c"))+'</div></div>';
-  h += '<div class="stat"><div class="lbl">'+esc(t("judges"))+'</div><div class="val">'+judgeNames.length+'</div><div class="req">'+esc(t("need3j"))+'</div></div>';
-  h += '<div class="stat"><div class="lbl">'+esc(t("span"))+'</div><div class="val" style="font-size:22px">'+esc(sp.text)+'</div><div class="req">'+esc(t("need1y"))+'</div></div>';
+  h += '<div class="stat"><div class="lbl">'+esc(t("judges"))+'</div><div class="val">'+judgeNames.length+'</div><div class="req">'+esc(t("need4j"))+'</div></div>';
+  h += '<div class="stat"><div class="lbl">'+esc(t("dna"))+'</div><div class="val">'+(dnaOk?"○":"—")+'</div><div class="req">'+esc(t("needDna"))+'</div></div>';
+  h += '<div class="stat"><div class="lbl">'+esc(t("span"))+'</div><div class="val" style="font-size:22px">'+esc(sp.text)+'</div><div class="req">'+esc(t("refOnly"))+'</div></div>';
   h += '</div><ul class="checklist">';
   for(const n of need){
     const cls = n.ok ? "m-ok" : (n.manual ? "m-warn" : "m-bad");
     const mk  = n.ok ? "○" : (n.manual ? "▲" : "×");
     h += '<li><span class="mark '+cls+'">'+mk+'</span><span><strong>'+esc(n.label)+'</strong>　'+esc(t("now"))+esc(n.now)+'</span></li>';
   }
-  h += '</ul></div>';
+  h += '</ul>';
+  h += '<label class="dnabox noprint"><input type="checkbox" id="dnaChk"'+(dnaOk?" checked":"")+'> <span>'+esc(t("dnaLabel"))+'</span></label>';
+  h += '<p class="hint" style="margin:6px 0 0">'+esc(t("dnaNote"))+'</p>';
+  h += '</div>';
 
   h += '<h2>'+esc(t("list"))+'</h2><div class="tablewrap"><table><thead><tr>'+
        '<th>'+esc(t("thDate"))+'</th><th>'+esc(t("thName"))+'</th><th>'+esc(t("thBreed"))+'</th>'+
@@ -341,6 +357,12 @@ function renderRows(term, rows, message){
        '<span id="shareMsg" class="hint"></span></div>';
 
   area.innerHTML = h;
+
+  const dnaChk = area.querySelector("#dnaChk");
+  if(dnaChk) dnaChk.addEventListener("change", () => {
+    if(dnaChk.checked) dnaDone[dnaKey] = true; else delete dnaDone[dnaKey];
+    saveDna(); renderRows(term, rows);
+  });
 
   area.querySelectorAll("input.judge").forEach(inp => {
     inp.addEventListener("input", () => { judges[inp.dataset.key] = inp.value; saveJudges(); });
