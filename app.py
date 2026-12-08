@@ -15,6 +15,7 @@ FCI の証明書 PDF は、ブラウザから直接は取れません。
 """
 
 import io
+import json
 import os
 import re
 import sqlite3
@@ -25,6 +26,23 @@ from flask import Flask, jsonify, render_template, request, send_file, abort
 from fci_client import fetch_certificate, FciError
 
 DB_PATH = os.environ.get("CACIB_DB", "cacib.db")
+
+# FCI の結果一覧は犬種名を原語（CANICHE など）で返します。
+# 英語名（POODLE）に直すための対訳表を読み込みます。
+BREEDS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "breeds.json")
+try:
+    with open(BREEDS_PATH, encoding="utf-8") as f:
+        BREEDS = json.load(f)
+except Exception:
+    BREEDS = {}
+
+
+def breed_en(name):
+    """原語の犬種名を英語名に直す。表に無ければそのまま返す。"""
+    if not name:
+        return name
+    hit = BREEDS.get(name.strip().upper())
+    return hit["en"] if hit else name
 
 app = Flask(__name__)
 
@@ -90,7 +108,12 @@ def api_search():
                LIMIT 500""",
             ("%" + name.upper() + "%",),
         )
-        rows = [dict(r) for r in cur.fetchall()]
+        rows = []
+        for r in cur.fetchall():
+            d = dict(r)
+            d["breed_src"] = d.get("breed")      # FCI が返した原語名
+            d["breed"] = breed_en(d.get("breed"))  # 画面に出す英語名
+            rows.append(d)
 
     return jsonify({"rows": rows, "message": ""})
 
