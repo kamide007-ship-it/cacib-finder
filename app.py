@@ -99,6 +99,22 @@ def index():
     return render_template("index.html")
 
 
+@app.after_request
+def no_cache_html(resp):
+    """検索ページは毎回取り直してもらう。
+
+    ページの中身（HTML と JavaScript）はここで配っています。
+    ブラウザが古いページを覚えていると、こちらを直しても
+    利用者の画面は古いままになります。それを防ぎます。
+    証明書の PDF は対象外です。
+    """
+    if resp.mimetype == "text/html":
+        resp.headers["Cache-Control"] = "no-store, must-revalidate"
+        resp.headers["Pragma"] = "no-cache"
+        resp.headers["Expires"] = "0"
+    return resp
+
+
 @app.route("/healthz")
 def healthz():
     """起こしておくための軽い入口。DB には触らない。"""
