@@ -53,6 +53,14 @@
   th,td{text-align:left; padding:10px 9px; border-bottom:1px solid var(--line); vertical-align:middle;}
   th{font-size:12px; letter-spacing:.04em; color:var(--sub); font-weight:600; text-transform:uppercase; white-space:nowrap;}
   td.num{white-space:nowrap;}
+  button.namelink{
+    background:none; border:none; padding:0; margin:0; font:inherit; font-weight:600;
+    color:var(--accent); text-align:left; cursor:pointer; text-decoration:underline;
+    text-underline-offset:3px; text-decoration-thickness:1px;
+  }
+  button.namelink:hover{text-decoration-thickness:2px;}
+  button.namelink[disabled]{color:inherit; text-decoration:none; cursor:default; opacity:1;}
+  @media print{ button.namelink{color:inherit; text-decoration:none;} }
   .tablewrap{overflow-x:auto; -webkit-overflow-scrolling:touch;}
   input.jctry{width:100%; min-width:84px; font-size:14px; padding:7px 9px; border:1px solid var(--line); border-radius:8px;}
   input.judge{width:100%; min-width:130px; font-size:14px; padding:7px 9px; border:1px solid var(--line); border-radius:8px;}
@@ -143,7 +151,7 @@ const T = {
     pathStd:"この犬種はワーキング・トライアルの対象外です。CACIB 4枚と、異なる3か国の異なる4名の審査員、DNA 登録が条件です。「3か国」は審査員の国籍で数えます。",
     pathUnk:"犬種を判定できませんでした。対象外犬種の条件（CACIB 4枚・審査員4名・審査員の国3か国）で表示しています。対象犬種の場合は条件が異なります。",
     dnaLabel:"DNA 登録済み", dnaNote:"DNA 登録は JKC 繁殖技術管理課への直接申請です。別途登録料がかかります。登録済みであれば再申請は不要です。",
-    now:"現在：", list:"CACIB 一覧",
+    now:"現在：", list:"CACIB 一覧", onlyThisDog:"この犬だけの一覧を見る",
     thDate:"授与日", thName:"犬名", thBreed:"犬種", thSex:"性別", thCountry:"国", thCity:"都市",
     thJudge:"審査員（手入力）", thJCtry:"審査員の国", thCert:"証明書",
     get:"取得", getting:"取得中", judgePh:"審査員名", jctryPh:"国名",
@@ -172,7 +180,7 @@ const T = {
     pathStd:"This breed is not subject to a working trial: 4 CACIBs awarded by 4 different judges from 3 different countries, plus DNA registration. The 3 countries are the judges' countries.",
     pathUnk:"The breed could not be identified. The non-working-trial requirements (4 / 3 / 4) are shown. A working-trial breed has different requirements.",
     dnaLabel:"DNA registered", dnaNote:"DNA registration is applied for directly to the JKC breeding department. A separate fee applies. No re-application is needed once registered.",
-    now:"Now: ", list:"CACIB list",
+    now:"Now: ", list:"CACIB list", onlyThisDog:"Show only this dog",
     thDate:"Date", thName:"Dog", thBreed:"Breed", thSex:"Sex", thCountry:"Country", thCity:"City",
     thJudge:"Judge (manual)", thJCtry:"Judge country", thCert:"Certificate",
     get:"Get", getting:"Working", judgePh:"Judge name", jctryPh:"Country",
@@ -405,7 +413,7 @@ function renderRows(term, rows, message){
   rows.forEach((r,i) => {
     h += '<tr>'+
       '<td class="num">'+esc(fmtDate(r.show_date))+'</td>'+
-      '<td>'+esc(r.name)+'</td>'+
+      '<td><button class="namelink" data-name="'+esc(r.name)+'" title="'+esc(t("onlyThisDog"))+'">'+esc(r.name)+'</button></td>'+
       '<td>'+esc(r.breed)+'</td>'+
       '<td class="num">'+esc(r.sex)+'</td>'+
       '<td>'+esc(r.country)+'</td>'+
@@ -446,6 +454,22 @@ function renderRows(term, rows, message){
   });
   area.querySelectorAll("button.cert").forEach(b =>
     b.addEventListener("click", () => getCertificate(rows[+b.dataset.i], b)));
+
+  // 犬名を押すと、その犬だけの一覧に切り替える。
+  area.querySelectorAll("button.namelink").forEach(b => {
+    const only = b.dataset.name;
+    if(only.toUpperCase() === term.trim().toUpperCase()){
+      b.disabled = true;           // すでにその犬だけを見ている
+      b.removeAttribute("title");
+      return;
+    }
+    b.addEventListener("click", () => {
+      const q = document.getElementById("q");
+      q.value = only;
+      doSearch();
+      q.scrollIntoView({behavior:"smooth", block:"start"});
+    });
+  });
   document.getElementById("btnCsv").addEventListener("click", () => csv(rows, term));
   document.getElementById("btnPrint").addEventListener("click", () => window.print());
   document.getElementById("btnShare").addEventListener("click", share);
