@@ -123,6 +123,11 @@ def status():
     })
 
 
+def _like_escape(word):
+    """LIKE のワイルドカード（% _ \\）を、ただの文字として扱わせる。"""
+    return word.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+
+
 @app.route("/api/search")
 def api_search():
     name = (request.args.get("name") or "").strip()
@@ -131,14 +136,21 @@ def api_search():
     if not db_ready():
         return jsonify({"rows": [], "message": "データがまだ入っていません"})
 
+    # 空白で区切った語を「すべて含む」で探します。
+    # 「SIRIUS BLACK GENE」で SIRIUS BLACK JP APPLAUSE GENE に当たるようにするためです。
+    # 語の順番は問いません。語が 1 つなら、これまでと同じ部分一致です。
+    words = [w for w in re.split(r"\s+", name.upper()) if w]
+    where = " AND ".join(["name_uc LIKE ? ESCAPE '\\'"] * len(words))
+    params = ["%" + _like_escape(w) + "%" for w in words]
+
     with db() as con:
         cur = con.execute(
             """SELECT name, breed, sex, show_date, country, city, period, grp, year
                FROM cacib
-               WHERE name_uc LIKE ?
+               WHERE """ + where + """
                ORDER BY substr(year,1,4), show_date
                LIMIT 500""",
-            ("%" + name.upper() + "%",),
+            params,
         )
         rows = []
         for r in cur.fetchall():

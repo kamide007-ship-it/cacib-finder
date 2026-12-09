@@ -104,7 +104,7 @@
     <input id="q" type="search" placeholder="IMPACT JP BLACK PHANTOM" autocomplete="off">
     <button id="btnSearch" data-t="search">検索</button>
   </div>
-  <p class="hint" data-t="hint">部分一致で探します。犬舎号だけでも検索できます。</p>
+  <p class="hint" data-t="hint">空白で区切った語をすべて含むものを探します。語の順番は問いません。犬舎号だけでも検索できます。</p>
 </section>
 
 <section id="resultArea"></section>
@@ -127,7 +127,7 @@ const T = {
   ja: {
     title:"犬名でCACIBを探す",
     lead:"血統書名を入れると、FCI公認国際ショーで得たCACIBの記録を一覧にします。証明書のPDFはボタンひとつで取得できます。C.I.B.（国際ビューティーチャンピオン）の要件を満たしているかも照合します。",
-    search:"検索", hint:"部分一致で探します。犬舎号だけでも検索できます。",
+    search:"検索", hint:"空白で区切った語をすべて含むものを探します。語の順番は問いません。犬舎号だけでも検索できます。",
     f1:"C.I.B. の要件は、JKC チャンピオン規程（FCI 執行委員会の改正に伴う第274回理事会決議）によります。ワーキング・トライアル対象外の犬種は、異なる3か国の異なる4名の審査員が交付した CACIB 4枚と、DNA 登録です。取得期間の制限（1年と1日）はありません。ワーキング・トライアル対象犬種は CACIB 2枚・2か国・2名＋ワーキング・テスト合格＋DNA 登録です。",
     f2:"審査員名はFCIの結果一覧に含まれません。証明書を見て手で入力してください。入力した内容はお使いの端末にだけ残ります。",
     f3:"記録と証明書はFCI（Fédération Cynologique Internationale）の公開データです。このページはFCIの公式サービスではありません。所属団体によっては例外規定があるため、申請前に各国団体へご確認ください。",
@@ -156,7 +156,7 @@ const T = {
   en: {
     title:"Find CACIBs by dog name",
     lead:"Type a registered name to list the CACIBs won at FCI international shows. Download the official certificate with one click. The page also checks the requirements for the C.I.B. title.",
-    search:"Search", hint:"Partial matches work. You can search by kennel name alone.",
+    search:"Search", hint:"Finds names containing every word you type, in any order. You can search by kennel name alone.",
     f1:"C.I.B. requirements follow the JKC championship regulations, revised after the FCI General Committee decision. For breeds not subject to a working test: 4 CACIBs awarded by 4 different judges from 3 different countries, plus DNA registration. The 3 countries are the judges' countries; the number of countries where the CACIBs were won does not matter. There is no minimum period between the first and the last CACIB. Breeds subject to a working trial need 2 CACIBs, 2 countries, 2 judges, a working test pass and DNA registration.",
     f2:"Judge names are not included in the FCI result lists. Enter them by hand from the certificates. What you type stays on your own device.",
     f3:"Records and certificates are public data from the FCI (Fédération Cynologique Internationale). This page is not an official FCI service. Some national organisations have exceptions, so confirm with yours before applying.",
