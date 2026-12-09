@@ -1,0 +1,43 @@
+# Render 無料プランのサービスを、決めた時間帯だけ起こしておく。
+#
+# 無料プランは15分アクセスがないと停止し、復帰に約1分かかる。
+# ただし無料枠は1か月750時間（ワークスペース単位）しかない。
+# 24時間起こすと1か月744時間となり、枠を使い切って
+# 同じワークスペースの無料サービスが全て止まる。
+#
+# そのため日本時間 6:00〜24:00 の18時間だけ起こす。
+# 1か月あたり約558時間で、他のサービスの分を残せる。
+#
+# 時間帯を変えるときは下の cron の時刻（UTC）を直す。
+#   日本時間 = UTC + 9時間
+#   UTC 21-23時 → 日本時間 6-8時
+#   UTC 0-14時  → 日本時間 9-23時
+
+name: 起こしておく
+
+on:
+  schedule:
+    - cron: "*/10 0-14,21-23 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 呼び出す
+        run: |
+          URL="https://cacib-finder.onrender.com/healthz"
+          # 予定が遅れても穴が空かないよう、1回の実行で3度ほど呼ぶ
+          for i in 1 2 3; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 90 "$URL" || echo "000")
+            echo "$(date -u '+%H:%M:%S') UTC  $i回目  HTTP $code"
+            [ "$i" -lt 3 ] && sleep 240
+          done

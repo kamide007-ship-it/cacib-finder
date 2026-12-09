@@ -99,6 +99,12 @@ def index():
     return render_template("index.html")
 
 
+@app.route("/healthz")
+def healthz():
+    """起こしておくための軽い入口。DB には触らない。"""
+    return {"ok": True}, 200
+
+
 @app.route("/api/status")
 def status():
     if not db_ready():
