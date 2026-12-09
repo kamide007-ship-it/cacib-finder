@@ -366,7 +366,7 @@ function cibCard(term, rows){
   c += '<div class="stat"><div class="lbl">'+esc(t("judges"))+'</div><div class="val">'+judgeNames.length+'</div><div class="req">'+esc(num("needJ",REQ.j))+'</div></div>';
   c += '<div class="stat"><div class="lbl">'+esc(t("jctry"))+'</div><div class="val">'+judgeCtry.length+'</div><div class="req">'+esc(num("needC",REQ.c))+'</div></div>';
   c += '<div class="stat"><div class="lbl">'+esc(t("countries"))+'</div><div class="val">'+countries.length+'</div><div class="req">'+esc(t("refOnly"))+'</div></div>';
-  if(wt) h += '<div class="stat"><div class="lbl">'+esc(t("wtest"))+'</div><div class="val">'+(wtOk?"○":"—")+'</div><div class="req">'+esc(t("needWt"))+'</div></div>';
+  if(wt) c += '<div class="stat"><div class="lbl">'+esc(t("wtest"))+'</div><div class="val">'+(wtOk?"○":"—")+'</div><div class="req">'+esc(t("needWt"))+'</div></div>';
   c += '<div class="stat"><div class="lbl">'+esc(t("dna"))+'</div><div class="val">'+(dnaOk?"○":"—")+'</div><div class="req">'+esc(t("needDna"))+'</div></div>';
   c += '<div class="stat"><div class="lbl">'+esc(t("span"))+'</div><div class="val" style="font-size:22px">'+esc(sp.text)+'</div><div class="req">'+esc(t("refOnly"))+'</div></div>';
   c += '</div><ul class="checklist">';
