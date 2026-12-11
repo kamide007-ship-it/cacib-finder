@@ -39,7 +39,7 @@ jobs:
           for i in 1 2 3; do
             code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 90 "$URL" || echo "000")
             echo "$(date -u '+%H:%M:%S') UTC  $i回目  HTTP $code"
-            if [ "$i" -lt 3 ]; then
+            if (( i < 3 )); then
               sleep 240
             fi
           done
